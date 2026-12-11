@@ -1,0 +1,302 @@
+{
+  "id": "364ef643-01ed-4f96-8582-4b0158190048",
+  "title": "Wildlife Removal",
+  "slug": "wildlife-removal",
+  "primaryKeyword": "wildlife removal",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Hear Scratching in the Attic?",
+      "buttonLink": "/contact?service=Wildlife%20Removal",
+      "buttonText": "Book a Free Inspection",
+      "description": "Book a free wildlife inspection with Tidewater Pest & Wildlife Control. We'll identify the animal, seal every entry, and back it with a written warranty."
+    },
+    "faqs": [
+      {
+        "answer": "We handle raccoons, squirrels, rats, mice, opossums, bats, snakes, and other nuisance wildlife commonly found in attics, crawlspaces, and wall cavities across the Lowcountry.",
+        "question": "Which animals do you remove from homes?"
+      },
+      {
+        "answer": "Yes. We provide wildlife removal throughout Charleston, SC, Mount Pleasant, SC, Summerville, SC, and James Island, SC, with locally based crews for fast scheduling.",
+        "question": "Do you serve Mount Pleasant, Summerville, and James Island?"
+      },
+      {
+        "answer": "Absolutely. We use live trapping, one-way exit doors, and relocation methods that comply with South Carolina DNR regulations, and we follow seasonal rules for protected species like bats.",
+        "question": "Is the removal process humane?"
+      },
+      {
+        "answer": "Every entry point is sealed with chew-proof exclusion materials, and the work is covered by a written re-entry warranty, so removed wildlife cannot simply return to the same gaps.",
+        "question": "How do you keep animals from coming back?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Wildlife%20Removal",
+      "ctaText": "Book a Free Inspection",
+      "headline": "Wildlife Removal",
+      "subheadline": "Humane, licensed wildlife removal for Lowcountry homes. We evict raccoons, squirrels, and other nuisance wildlife, then seal every entry point so they stay out for good."
+    },
+    "slots": {
+      "serviceArea": "Proudly serving Charleston, Mount Pleasant, Summerville, and James Island, SC.",
+      "serviceOverview": "Licensed wildlife removal and permanent exclusion for Charleston-area homes."
+    },
+    "excerpt": "Humane, licensed wildlife removal for Lowcountry homes. We evict raccoons, squirrels, and other nuisance wildlife, then seal every entry point so they stay out ",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Inspection",
+          "stepNumber": 1,
+          "description": "A licensed technician identifies the species, locates all entry points, and documents damage with a written scope and flat-rate quote."
+        },
+        {
+          "title": "Humane Removal",
+          "stepNumber": 2,
+          "description": "We deploy species-appropriate trapping, one-way doors, and DNR-compliant relocation to clear your home of wildlife safely."
+        },
+        {
+          "title": "Exclusion & Sanitization",
+          "stepNumber": 3,
+          "description": "Every entry point is sealed with durable materials, affected areas are disinfected, and your written warranty is delivered."
+        }
+      ],
+      "headline": "Our Wildlife Removal Process"
+    },
+    "features": [
+      {
+        "title": "Humane, Licensed Removal",
+        "description": "Live trapping, one-way doors, and relocation methods that comply with all South Carolina wildlife regulations."
+      },
+      {
+        "title": "Permanent Exclusion Repairs",
+        "description": "Galvanized steel barriers, sealed flashing, and vent screening that close every entry point, not just the obvious ones."
+      },
+      {
+        "title": "Full Sanitization & Warranty",
+        "description": "Attic and crawlspace decontamination, pheromone cleanup, and a written re-entry warranty on all sealed areas."
+      }
+    ],
+    "overview": [
+      "Unwanted wildlife in your attic or crawlspace is more than a nuisance. Raccoons, squirrels, rats, and bats tear insulation, chew wiring, and leave droppings that threaten your family's health. Tidewater Pest & Wildlife Control provides licensed wildlife removal across Charleston, Mount Pleasant, Summerville, and James Island, combining humane trapping with permanent exclusion work that solves the problem at its source.",
+      "Our process starts with a full-property inspection to identify the species, entry points, and extent of damage. From there we build a customized removal plan: live trapping and relocation where appropriate, one-way door systems for roosting animals, and durable exclusion barriers made from galvanized steel and sealed flashing. Every job ends with sanitization and damage assessment so your home is restored, not just cleared.",
+      "Homeowners choose Tidewater because we pair wildlife biology expertise with construction-grade repair. Our technicians are licensed and insured, our trapping methods follow South Carolina wildlife regulations, and our exclusion warranties are documented in writing. The result is measurable: sealed entry points, verified animal removal, and a home that stays protected through every Lowcountry season."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Typical time for a squirrel pair to destroy attic insulation",
+            "value": "2-4 weeks"
+          },
+          {
+            "label": "More likely for homes with open crawlspace vents to attract wildlife",
+            "value": "3x"
+          }
+        ],
+        "bullets": [
+          "Scratching, thumping, or chattering sounds in attics or walls",
+          "Torn soffits, bent vents, or greasy entry stains on siding",
+          "Droppings, shredded insulation, or strong ammonia-like odors",
+          "Upended trash cans and raided pet food or bird feeders"
+        ],
+        "eyebrow": "The Problem",
+        "heading": "Wildlife Removal Challenges in Lowcountry Homes",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Charleston-area homes face constant wildlife pressure. Attics offer warm, dry shelter for squirrels and raccoons, while raised crawlspaces common in James Island and Summerville invite rats, opossums, and snakes. Coastal humidity accelerates the damage once animals move in, soaking insulation and breeding mold beneath droppings and nesting material.",
+          "Most homeowners first notice scratching in walls at dawn or dusk, or find torn soffit panels and pushed-up roof vents. Ignoring these signs is costly: a single raccoon family can destroy insulation within weeks, and chewed wiring creates a genuine fire hazard. Early professional wildlife removal is always cheaper than structural repair and rewiring."
+        ]
+      },
+      {
+        "id": "process-technical",
+        "table": {
+          "rows": [
+            [
+              "Squirrels",
+              "One-way exit doors",
+              "Soffit gaps, roof vents"
+            ],
+            [
+              "Raccoons",
+              "Live trapping and relocation",
+              "Chimney caps, fascia repair"
+            ],
+            [
+              "Rats",
+              "Trapping and baiting",
+              "Sealing gaps over 1/4 inch"
+            ],
+            [
+              "Bats",
+              "Seasonal one-way excluders",
+              "Ridge vents, gable ends"
+            ]
+          ],
+          "headers": [
+            "Animal",
+            "Removal Method",
+            "Exclusion Focus"
+          ]
+        },
+        "bullets": [
+          "Full-property inspection with species identification and entry mapping",
+          "Humane trapping, one-way doors, and DNR-compliant relocation",
+          "Galvanized steel exclusion, sealed flashing, and vent screening",
+          "Attic sanitization, insulation assessment, and written warranty"
+        ],
+        "eyebrow": "Our Method",
+        "heading": "How Our Licensed Wildlife Removal Process Works",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every wildlife removal job begins with a comprehensive inspection. We identify the species by tracks, droppings, and entry-point wear, then map every gap larger than a quarter inch. Thermal imaging and crawlspace cameras help us locate hidden nests so nothing is left behind to attract the next invader.",
+          "Removal techniques match the animal. Squirrels and rats exit through one-way door systems that prevent re-entry; raccoons and opossums are live-trapped and released per South Carolina DNR regulations. Bats receive special handling under seasonal exclusion rules, protecting both your home and protected roosts."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Of entry points sealed and photo-documented",
+            "value": "100%"
+          },
+          {
+            "label": "Written re-entry warranty on exclusion work",
+            "value": "1 year"
+          }
+        ],
+        "bullets": [
+          "Photo-documented exclusion and repair report",
+          "Attic and crawlspace sanitization and deodorization",
+          "Insulation damage assessment with restoration options",
+          "Written re-entry warranty on all sealed entry points"
+        ],
+        "eyebrow": "Deliverables",
+        "heading": "What Your Wildlife Removal Service Includes",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "When the traps come down, the real deliverable begins. Our exclusion crews install chew-proof barriers over entry points, replace compromised vent covers, and reinforce crawlspace doors. We document every repair with photos so you can see exactly where animals were entering and how each gap was closed.",
+          "We finish with full sanitization of affected areas using commercial-grade disinfectants that neutralize urine, droppings, and pheromone trails. Pheromone cleanup matters: residual scent is the number-one reason new wildlife re-investigates a previously infested attic. Your written service report outlines all work completed and the terms of our re-entry warranty."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Confirm exclusion work is included, not just trapping",
+          "Verify SC DNR-compliant, humane removal methods",
+          "Demand a written warranty and photo documentation",
+          "Choose locally based crews for fast follow-up"
+        ],
+        "eyebrow": "Decision Guide",
+        "heading": "Choosing a Wildlife Removal Provider in the Lowcountry",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Not all wildlife removal is equal. Some companies trap animals but never seal the entry points, guaranteeing a repeat visit within months. Ask any provider whether exclusion is included, whether methods comply with South Carolina DNR rules, and whether the warranty is in writing. Licensed, insured technicians should be standard, not a premium.",
+          "Tidewater Pest & Wildlife Control serves Charleston, Mount Pleasant, Summerville, and James Island from locally based crews, so response times stay short and follow-ups stay accountable. Our free inspection includes a written scope before any work begins, and our exclusion work is backed by a documented re-entry warranty. Learn more on our services page or explore neighborhood-level pages for your area."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Wildlife Removal in Charleston",
+        "href": "/local-services/wildlife-removal-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Wildlife Removal in Mount Pleasant",
+        "href": "/local-services/wildlife-removal-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Wildlife Removal in Summerville",
+        "href": "/local-services/wildlife-removal-summerville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Wildlife Removal in James Island",
+        "href": "/local-services/wildlife-removal-james-island",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Wildlife Removal",
+    "firstH2": "Explore Wildlife Removal",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/services/wildlife-removal",
+        "name": "Wildlife Removal",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover wildlife removal with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now.",
+        "serviceType": "wildlife removal"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "Which animals do you remove from homes?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We handle raccoons, squirrels, rats, mice, opossums, bats, snakes, and other nuisance wildlife commonly found in attics, crawlspaces, and wall cavities across the Lowcountry.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve Mount Pleasant, Summerville, and James Island?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We provide wildlife removal throughout Charleston, SC, Mount Pleasant, SC, Summerville, SC, and James Island, SC, with locally based crews for fast scheduling.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is the removal process humane?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. We use live trapping, one-way exit doors, and relocation methods that comply with South Carolina DNR regulations, and we follow seasonal rules for protected species like bats.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do you keep animals from coming back?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every entry point is sealed with chew-proof exclusion materials, and the work is covered by a written re-entry warranty, so removed wildlife cannot simply return to the same gaps.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover wildlife removal with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now."
+      }
+    ],
+    "metaTitle": "Wildlife Removal by Tidewater Pest - Official Site |...",
+    "keywordDensity": 2.34,
+    "primaryKeyword": "wildlife removal",
+    "metaDescription": "Discover wildlife removal with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:21.679Z"
+}

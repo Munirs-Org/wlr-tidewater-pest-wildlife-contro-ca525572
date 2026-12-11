@@ -1,0 +1,345 @@
+{
+  "id": "2d42c500-c9d0-4ddc-83a2-37654a647efd",
+  "title": "Mount Pleasant, SC",
+  "slug": "mount-pleasant-sc",
+  "primaryKeyword": "residential pest control in mount pleasant",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book a Free Inspection in Mount Pleasant",
+      "buttonLink": "/contact?service=Residential%20Pest%20Control%20in%20Mount%20Pleasant",
+      "buttonText": "Book a Free Inspection",
+      "description": "Get licensed residential pest control in Mount Pleasant from Tidewater Pest & Wildlife Control. Schedule your free inspection today and protect your home from termites, mosquitoes, rodents, bed bugs, and wildlife."
+    },
+    "faqs": [
+      {
+        "answer": "Most Lowcountry homes benefit from quarterly service, with mosquito barrier treatments during the warmer months and an annual termite inspection. After your free inspection, we recommend a schedule based on your property's specific exposure.",
+        "question": "How often should my Mount Pleasant home be treated for pests?"
+      },
+      {
+        "answer": "Yes. Our licensed termite inspections include documented findings suitable for real estate transactions and lender requirements throughout the Mount Pleasant and Charleston area.",
+        "question": "Do you provide termite inspection letters for home sales?"
+      },
+      {
+        "answer": "Yes. Our wildlife removal service humanely traps and removes nuisance animals, then performs exclusion repairs on entry points like soffits, gable vents, and roofline gaps to prevent re-entry.",
+        "question": "Can you remove squirrels or raccoons from my attic?"
+      },
+      {
+        "answer": "We use targeted, EPA-registered products applied by licensed technicians, with exterior-first methods and clear re-entry guidance. We review all safety precautions with you before any interior treatment.",
+        "question": "Are treatments safe for children and pets?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20Pest%20Control%20in%20Mount%20Pleasant",
+      "ctaText": "Book a Free Inspection",
+      "headline": "Residential Pest Control in Mount Pleasant",
+      "subheadline": "Licensed residential pest control in Mount Pleasant, built for Lowcountry homes. Termites, mosquitoes, rodents, bed bugs, and wildlife handled by local experts."
+    },
+    "slots": {
+      "ctaPrimary": "Book a Free Inspection",
+      "ctaSecondary": "Explore All Service Areas",
+      "relatedLinks": "Termite Inspections in Mount Pleasant | Mosquito Control in Mount Pleasant | Rodent Exclusion in Mount Pleasant | Bed Bug Treatment in Mount Pleasant | Wildlife Removal in Mount Pleasant | Service Areas | Summerville, SC | Contact Us",
+      "localCoverage": "Serving Mount Pleasant, SC and surrounding Charleston-area communities."
+    },
+    "excerpt": "Licensed residential pest control in Mount Pleasant, built for Lowcountry homes. Termites, mosquitoes, rodents, bed bugs, and wildlife handled by local experts.",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Inspection",
+          "stepNumber": 1,
+          "description": "A licensed technician inspects your home's interior, exterior, crawl space, and attic, documenting pest activity, moisture issues, and potential entry points."
+        },
+        {
+          "title": "Customized Treatment Plan",
+          "stepNumber": 2,
+          "description": "We review findings with you, recommend the right mix of termite, mosquito, rodent, bed bug, or wildlife services, and provide upfront pricing."
+        },
+        {
+          "title": "Treatment and Ongoing Protection",
+          "stepNumber": 3,
+          "description": "We complete the treatment, seal exclusion points where needed, and provide seasonal follow-up so protection holds through Mount Pleasant's long pest season."
+        }
+      ],
+      "headline": "How Mount Pleasant Service Works"
+    },
+    "features": [
+      {
+        "title": "Licensed Lowcountry Expertise",
+        "description": "Licensed technicians who understand Mount Pleasant's coastal pest pressures, from marsh-side mosquitoes to subterranean termite colonies in crawl spaces."
+      },
+      {
+        "title": "Full-Service Residential Coverage",
+        "description": "One local team for termite inspections, mosquito control, rodent exclusion, bed bug treatment, and wildlife removal, so your home is protected without juggling contractors."
+      },
+      {
+        "title": "Exclusion-First Prevention",
+        "description": "We seal the entry points that cause repeat infestations, combining humane wildlife removal and rodent exclusion with documented prevention recommendations."
+      }
+    ],
+    "overview": [
+      "Mount Pleasant homes sit in a humid coastal climate where termites, mosquitoes, fire ants, rodents, and nesting wildlife thrive nearly year-round. Tidewater Pest & Wildlife Control provides licensed residential pest control in Mount Pleasant designed around these pressures, protecting your home's structure, yard, and indoor living spaces with treatments tailored to each property.",
+      "Our approach starts with a thorough inspection of your home's perimeter, crawl space, attic, and foundation. From there we build a service plan combining termite inspections, mosquito reduction, rodent exclusion, bed bug treatment, and wildlife removal, so homeowners receive one coordinated program instead of piecemeal visits from multiple contractors.",
+      "Every Mount Pleasant service plan is documented with findings, treatment notes, and prevention recommendations you can act on. Homeowners get measurable outcomes: reduced mosquito activity, sealed entry points, verified termite clearance, and seasonal protection backed by a licensed, locally operated team."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Termite activity window in the Lowcountry",
+            "value": "Year-round"
+          },
+          {
+            "label": "Core residential offerings available locally",
+            "value": "5 services"
+          }
+        ],
+        "bullets": [
+          "Subterranean termites remain active through mild Lowcountry winters",
+          "Mosquito season in Mount Pleasant can stretch from March into November",
+          "Roof rats and mice commonly enter through gable vents and utility penetrations",
+          "Marsh-adjacent neighborhoods face higher seasonal pest density"
+        ],
+        "eyebrow": "Local Pest Pressure",
+        "heading": "Residential Pest Control in Mount Pleasant: Why Local Conditions Matter",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Mount Pleasant's marsh edges, live oaks, and high humidity create ideal conditions for subterranean termites, standing-water mosquitoes, and rodents seeking attic shelter during cooler months. Homes near tidal creeks and retention ponds face elevated mosquito and termite pressure that generic, one-size-fits-all treatments rarely address correctly.",
+          "Effective residential pest control in Mount Pleasant begins with understanding how water, vegetation, and construction styles interact. Crawl space moisture, deck undersides, and roofline gaps are the most common failure points we find, and each requires a specific exclusion or treatment strategy rather than a blanket chemical application."
+        ]
+      },
+      {
+        "id": "scope",
+        "table": {
+          "rows": [
+            [
+              "Termite Inspections",
+              "Foundation, crawl space, wood members",
+              "Year-round, annual minimum"
+            ],
+            [
+              "Mosquito Control",
+              "Yard barrier + standing water reduction",
+              "Spring through fall"
+            ],
+            [
+              "Rodent Exclusion",
+              "Attic, roofline, utility penetrations",
+              "Fall and winter peaks"
+            ],
+            [
+              "Bed Bug Treatment",
+              "Bedrooms, furniture, harborages",
+              "As needed"
+            ],
+            [
+              "Wildlife Removal",
+              "Attics, soffits, chimneys",
+              "Fall and spring"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Typical Focus",
+            "Best Season"
+          ]
+        },
+        "bullets": [
+          "Termite inspections with documented findings and clearance letters",
+          "Mosquito control focused on breeding-site reduction and barrier treatment",
+          "Rodent exclusion combining trapping with physical sealing of entry points",
+          "Bed bug treatment and humane wildlife removal with follow-up verification"
+        ],
+        "eyebrow": "Service Scope",
+        "heading": "What Our Mount Pleasant Home Services Cover",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our Mount Pleasant residential program covers the full range of household pest threats. Licensed termite inspections establish a structural baseline, mosquito control targets resting and breeding sites around your yard, and rodent exclusion seals the actual entry points rather than only baiting activity you can see.",
+          "When bed bugs appear after travel or used furniture purchases, our treatment protocol addresses mattresses, box springs, seams, and surrounding harborages. Wildlife removal handles squirrels, raccoons, and other nuisance animals humanely, followed by exclusion repairs so the problem does not repeat next season."
+        ]
+      },
+      {
+        "id": "process",
+        "bullets": [
+          "Free initial inspection with written findings",
+          "Clear, upfront pricing before any treatment begins",
+          "Exterior-first treatment approach to limit indoor disruption",
+          "Post-service documentation and prevention guidance"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "Scheduling and What to Expect on Service Day",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Booking residential pest control in Mount Pleasant starts with a free inspection, typically scheduled within a few business days. Your technician walks the property with you, documents evidence, and explains findings in plain language before any treatment is recommended or priced.",
+          "Service visits are designed to be minimally disruptive. Interior work is targeted and approved by you in advance, while exterior treatments handle most ongoing prevention. After each visit you receive notes on what was done, what was found, and what to watch for between appointments."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Initial home inspection",
+            "value": "Free"
+          },
+          {
+            "label": "All five residential services coordinated",
+            "value": "1 plan"
+          }
+        ],
+        "eyebrow": "Results & Value",
+        "heading": "Measurable Outcomes for Mount Pleasant Homeowners",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Homeowners judge pest control by results: fewer mosquitoes at the patio table, no rodent noise in the attic, and termite clearance that holds up during a home sale or insurance review. Our programs are built to produce those visible, documentable outcomes season after season.",
+          "Because we are locally licensed and Lowcountry-focused, follow-up visits are fast and recommendations reflect real neighborhood conditions. Whether you live near Old Village or in a newer plantation-style community, your plan adjusts to your property's specific exposure, not a generic route schedule."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Termite Inspections in Mount Pleasant",
+        "href": "/local-services/termite-inspections-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Mosquito Control in Mount Pleasant",
+        "href": "/local-services/mosquito-control-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Rodent Exclusion in Mount Pleasant",
+        "href": "/local-services/rodent-exclusion-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Bed Bug Treatment in Mount Pleasant",
+        "href": "/local-services/bed-bug-treatment-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Wildlife Removal in Mount Pleasant",
+        "href": "/local-services/wildlife-removal-mount-pleasant",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Termite Inspections",
+        "slug": "termite-inspections",
+        "href": "/local-services/termite-inspections-mount-pleasant",
+        "excerpt": "Tidewater Pest & Wildlife Control delivers specialized termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Every e",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Mosquito Control",
+        "slug": "mosquito-control",
+        "href": "/local-services/mosquito-control-mount-pleasant",
+        "excerpt": "Licensed mosquito control for homes across the Lowcountry, from Charleston and Mount Pleasant to Summerville and James Island. Season-long treatments that recla",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Rodent Exclusion",
+        "slug": "rodent-exclusion",
+        "href": "/local-services/rodent-exclusion-mount-pleasant",
+        "excerpt": "Seal rats and mice out of your Lowcountry home for good. Licensed exclusion work backed by free inspections across Charleston, Mount Pleasant, Summerville, and ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Bed Bug Treatment",
+        "slug": "bed-bug-treatment",
+        "href": "/local-services/bed-bug-treatment-mount-pleasant",
+        "excerpt": "Licensed bed bug treatment for homes across the Lowcountry, from Charleston to Summerville. Tidewater Pest & Wildlife Control finds every hiding spot and elimin",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Wildlife Removal",
+        "slug": "wildlife-removal",
+        "href": "/local-services/wildlife-removal-mount-pleasant",
+        "excerpt": "Humane, licensed wildlife removal for Lowcountry homes. We evict raccoons, squirrels, and other nuisance wildlife, then seal every entry point so they stay out ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential Pest Control in Mount Pleasant",
+    "firstH2": "Explore Residential Pest Control In Mount Pleasant",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/service-areas/mount-pleasant-sc",
+        "name": "Residential Pest Control in Mount Pleasant",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Residential pest control in mount pleasant: clear specifications, transparent pricing, and verified quality. Review the full details, then order...",
+        "serviceType": "residential pest control in mount pleasant"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should my Mount Pleasant home be treated for pests?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most Lowcountry homes benefit from quarterly service, with mosquito barrier treatments during the warmer months and an annual termite inspection. After your free inspection, we recommend a schedule based on your property's specific exposure.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you provide termite inspection letters for home sales?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our licensed termite inspections include documented findings suitable for real estate transactions and lender requirements throughout the Mount Pleasant and Charleston area.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you remove squirrels or raccoons from my attic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our wildlife removal service humanely traps and removes nuisance animals, then performs exclusion repairs on entry points like soffits, gable vents, and roofline gaps to prevent re-entry.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are treatments safe for children and pets?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We use targeted, EPA-registered products applied by licensed technicians, with exterior-first methods and clear re-entry guidance. We review all safety precautions with you before any interior treatment.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Residential pest control in mount pleasant: clear specifications, transparent pricing, and verified quality. Review the full details, then order..."
+      }
+    ],
+    "metaTitle": "Residential Pest Control In Mount Pleasant — Guide |...",
+    "keywordDensity": 4.05,
+    "primaryKeyword": "residential pest control in mount pleasant",
+    "metaDescription": "Residential pest control in mount pleasant: clear specifications, transparent pricing, and verified quality. Review the full details, then order...",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:38.970Z"
+}

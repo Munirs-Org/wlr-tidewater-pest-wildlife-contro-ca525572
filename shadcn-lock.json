@@ -1,0 +1,282 @@
+{
+  "catalogName": "wlr-shadcn-official-catalog",
+  "license": "MIT (shadcn/ui — https://github.com/shadcn-ui/ui/blob/main/LICENSE.md). Components are source-copied into generated sites and become site-owned code.",
+  "revisionSha256": {
+    "shadcn-button": "31a3c1274bff6fa6ebb320ee1474e9fa7797641dc7a8913e464e9b1f3efc0d15",
+    "shadcn-card": "d11a50a8c20c5e61fbb2dec91364f1ad53d0f63ae91d59516922cb83ea8f60ec",
+    "shadcn-label": "6aca2f526553982c6aec3fa13141e8367209141e07a754757d464b0a60bb9345",
+    "shadcn-input": "455cb9a257965d9ed2a7e6fbf6f966e623ea9c06605dab8a537cf6818c920804",
+    "shadcn-textarea": "6acb7040eb48fbd92e71b29f6ec49b67026dbe14797c338c84fb377a82e300ad",
+    "shadcn-separator": "0f0c829d2cd6ad98c5f14c8d4cdc447ac5fe958bd997ea8ae4325ebf096688ea",
+    "shadcn-badge": "283afc9e3ab5e96193bf75283aacd864374f3ce0e6443d7b2aa668b2bc0711d0",
+    "shadcn-accordion": "93254d43d27259998b10c7bb5261f85bdc44509d46309a5c10a1e5d126a8d279",
+    "shadcn-tabs": "49320e6dcf56570753bb14ed3f5d66acf07d12e183c0e9024466995b25be5b1d",
+    "shadcn-dialog": "0115e3a57aa55a978c5fed0d77f7e98edd694215aae3e569def3fff722ba9f26",
+    "shadcn-sheet": "bdf118300491675f05a9181af491217ba690929338aefd108437c2b07d25432f",
+    "shadcn-select": "ca3189ea8101a04f144b6d0f0e7330841639bfa5f4d57e7cca0894d39b30817b",
+    "shadcn-checkbox": "567b649e4cd68c05bfdc58ca00fa04aee38bca291cd6f16ed7776ec06ba3d6bd",
+    "shadcn-switch": "cc526c3a4827be315be746355a988e22dacc99d663ed31924fd30c2507cdc005",
+    "shadcn-avatar": "f843fc6e2d2fea1337bdcdc8b70c5189f84562d87f8e852e994f4bbdd7cd229d",
+    "shadcn-table": "35a45f90ee92883533c4c1029212d38bd263694e90ea54fbfaf66a099f7d3cc4",
+    "shadcn-tooltip": "1b7b452b34beab05b22bd653963abd1c88ebd8e9ebcc89dcaebf4ac4938c929e",
+    "shadcn-popover": "78793171b536e0c335ad51b1313619e533566b514d3503ef60c94dc9d3ccfbef",
+    "shadcn-dropdown-menu": "235b1231cf71d94225eccd6c19117e7fa7b09cf256d23a199d63aee53265fd52",
+    "shadcn-breadcrumb": "18043f281e20e08fa017a3bba2b2dec462ebba2b0ebf9685b34225cf7b253bfa",
+    "shadcn-alert": "413c97869ec0e53efa4a37f590833bcf4a7a57255f5a2e909c6bb5bac7b4570d",
+    "shadcn-collapsible": "fdc6666e9c728d7e731b0e4d67e11db81020aff47408c259549fc1aefcc8e3e7",
+    "shadcn-skeleton": "1ed4d99f9d632d9697a054eefcd19932abd68cef7808407986f6e14da401edf7",
+    "shadcn-progress": "ca0c7ae4d88b8039a9ee64653569cf8be6a058070d9f719d2294c9d49d56bcab"
+  },
+  "items": [
+    {
+      "name": "shadcn-accordion",
+      "upstream": "accordion",
+      "files": [
+        {
+          "path": "components/ui/accordion.tsx",
+          "sha256": "ced1e58a0cb6836ac3c2cceb48c8cd6def30b488d17da85d07cd16312d993228"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-alert",
+      "upstream": "alert",
+      "files": [
+        {
+          "path": "components/ui/alert.tsx",
+          "sha256": "afeb8ee000195794ccffbf82ab1860bf083e61d355cbe1385fc6ad73fdecfae8"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-avatar",
+      "upstream": "avatar",
+      "files": [
+        {
+          "path": "components/ui/avatar.tsx",
+          "sha256": "d6b19fe40f7e7d5fd4ba8a4dc38632defa4df0e2a82adde6347773427148f882"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-badge",
+      "upstream": "badge",
+      "files": [
+        {
+          "path": "components/ui/badge.tsx",
+          "sha256": "1cea23b5dbeb31fa82fb94a515d470d8190e661a86defff2e39c0a5f643bfb2a"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-breadcrumb",
+      "upstream": "breadcrumb",
+      "files": [
+        {
+          "path": "components/ui/breadcrumb.tsx",
+          "sha256": "38b323cd1ab64e41cb19958ad6bc0282beeaabaf0cf400f076781bbcdc5228b0"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-button",
+      "upstream": "button",
+      "files": [
+        {
+          "path": "components/ui/button.tsx",
+          "sha256": "134045d5c96697e844b472bcdd02a979173d3cd4531d766f8b2f6fd5b1a59a87"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-card",
+      "upstream": "card",
+      "files": [
+        {
+          "path": "components/ui/card.tsx",
+          "sha256": "a5b175cd1840c1e4efa5556f623f03d238c1faf04957965f57338ef480bee9c5"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-checkbox",
+      "upstream": "checkbox",
+      "files": [
+        {
+          "path": "components/ui/checkbox.tsx",
+          "sha256": "a7068fe7b1840081a0dfdb62a29a39bda24e3cff6752a8788249301a8a79e331"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-collapsible",
+      "upstream": "collapsible",
+      "files": [
+        {
+          "path": "components/ui/collapsible.tsx",
+          "sha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-dialog",
+      "upstream": "dialog",
+      "files": [
+        {
+          "path": "components/ui/dialog.tsx",
+          "sha256": "0a85c31675f8269b3b1308fff0ab10d5cda1a090a550a1a74a8f7f439a92ea06"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-dropdown-menu",
+      "upstream": "dropdown-menu",
+      "files": [
+        {
+          "path": "components/ui/dropdown-menu.tsx",
+          "sha256": "c84b54bc6c8ae8f3ec5a8999000623b25776318739f2e91de3c70d85bb56e95a"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-input",
+      "upstream": "input",
+      "files": [
+        {
+          "path": "components/ui/input.tsx",
+          "sha256": "7a755bf51f24f0ed866bb3de95d6fd639211ade2d7f69b502697ea38244f32d6"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-label",
+      "upstream": "label",
+      "files": [
+        {
+          "path": "components/ui/label.tsx",
+          "sha256": "07701d739a3796f1e2318eb160f87de4324616f1c6271a282f1676fc6ef317f1"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-lib-utils",
+      "upstream": "lib-utils",
+      "files": [
+        {
+          "path": "lib/utils.ts",
+          "sha256": "74a147991a119f1c4cdc25a4d9b22713632fa32eb136e55ab6939b006d71b9d6"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-popover",
+      "upstream": "popover",
+      "files": [
+        {
+          "path": "components/ui/popover.tsx",
+          "sha256": "5c20c50041dd3a0f689ca77054b10796802de07737ca6591873d01f73325f307"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-progress",
+      "upstream": "progress",
+      "files": [
+        {
+          "path": "components/ui/progress.tsx",
+          "sha256": "1f6eb12292b38dd1601319ff7d6fc7dfefb8b988813962d688b3a9782000980a"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-select",
+      "upstream": "select",
+      "files": [
+        {
+          "path": "components/ui/select.tsx",
+          "sha256": "a25676a80cb8ea9b90a1daad062dbbd84cafba68d72dd868f390c3bf487e230c"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-separator",
+      "upstream": "separator",
+      "files": [
+        {
+          "path": "components/ui/separator.tsx",
+          "sha256": "6d201fb9e3518b475cc60145d5f2fa19fef674e8372851ba343f1a121855be02"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-sheet",
+      "upstream": "sheet",
+      "files": [
+        {
+          "path": "components/ui/sheet.tsx",
+          "sha256": "1431af1f2a0f4cd2623cf888241715fa312db1bc54af038d4518b0130b136993"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-skeleton",
+      "upstream": "skeleton",
+      "files": [
+        {
+          "path": "components/ui/skeleton.tsx",
+          "sha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-switch",
+      "upstream": "switch",
+      "files": [
+        {
+          "path": "components/ui/switch.tsx",
+          "sha256": "62bd507d11a7abe5d0fc0b0bb805c794dcff5f75cff8c63e7dd58aec763d9cf5"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-table",
+      "upstream": "table",
+      "files": [
+        {
+          "path": "components/ui/table.tsx",
+          "sha256": "84be8055e88e5aebcc3f0d14ec68a03129b0eb65c7619e18866fe74a3a8b81e1"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-tabs",
+      "upstream": "tabs",
+      "files": [
+        {
+          "path": "components/ui/tabs.tsx",
+          "sha256": "bc6b1c115fcc9d63d8f14cecd4fcb43cd0b8b201a5d295419296fe9e0ba1623f"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-textarea",
+      "upstream": "textarea",
+      "files": [
+        {
+          "path": "components/ui/textarea.tsx",
+          "sha256": "237e4eaf9372b360cc2049724a04a86f79b990c4b4546c62e378e70f5669116c"
+        }
+      ]
+    },
+    {
+      "name": "shadcn-tooltip",
+      "upstream": "tooltip",
+      "files": [
+        {
+          "path": "components/ui/tooltip.tsx",
+          "sha256": "345bc589a285ece3622bf18f4c842107836cf6fc8a9055b0a604db0cf6c83551"
+        }
+      ]
+    }
+  ]
+}

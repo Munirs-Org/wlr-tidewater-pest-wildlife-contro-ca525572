@@ -1,0 +1,197 @@
+{
+  "id": "29e0b015-60f4-481d-a4de-ff44583c2474",
+  "title": "Termite Inspections",
+  "slug": "termite-inspections",
+  "primaryKeyword": "termite inspections",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Schedule Termite Inspections?",
+      "buttonLink": "/contact?service=Termite%20Inspections",
+      "buttonText": "Request a Quote",
+      "description": "Request a tailored estimate from Tidewater Pest & Wildlife Control or reach out directly with your questions."
+    },
+    "faqs": [
+      {
+        "answer": "Our termite inspections service covers initial inspection, clear scope confirmation, precision execution, and a final walkthrough so you know exactly what to expect before work begins.",
+        "question": "What is included in termite inspections from Tidewater Pest & Wildlife Control?"
+      },
+      {
+        "answer": "Use the Request Quote button on this page or reach out via our contact form to share your details and preferred timing.",
+        "question": "How do I request a quote or schedule termite inspections?"
+      },
+      {
+        "answer": "Tidewater Pest & Wildlife Control provides termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Contact our team to confirm appointment availability in your area.",
+        "question": "Which areas does Tidewater Pest & Wildlife Control serve for termite inspections?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Termite%20Inspections",
+      "ctaText": "Request Termite Inspections Quote",
+      "headline": "Termite Inspections",
+      "subheadline": "Dedicated termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC from Tidewater Pest & Wildlife Control. Request a clear estimate or speak directly with our team."
+    },
+    "slots": {},
+    "excerpt": "Tidewater Pest & Wildlife Control delivers specialized termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Every e",
+    "process": {
+      "steps": [
+        {
+          "title": "Consultation & Scope Review",
+          "stepNumber": 1,
+          "description": "Share your goals for termite inspections by phone or quote form so Tidewater Pest & Wildlife Control can recommend the exact right scope and timeline."
+        },
+        {
+          "title": "Precision Execution",
+          "stepNumber": 2,
+          "description": "Our specialists complete every stage of termite inspections using proven methods, clean preparation, and verified quality checks."
+        },
+        {
+          "title": "Final Walkthrough & Follow-Through",
+          "stepNumber": 3,
+          "description": "Review the finished results together with care recommendations and direct ongoing support from Tidewater Pest & Wildlife Control."
+        }
+      ],
+      "headline": "How Our Termite Inspections Process Works"
+    },
+    "features": [
+      {
+        "title": "Termite Inspections Scope & Craft",
+        "description": "Tailored termite inspections delivered by Tidewater Pest & Wildlife Control across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC."
+      },
+      {
+        "title": "Clear Standards & Expectations",
+        "description": "Transparent scope review, careful preparation, and verified quality checks on every termite inspections engagement."
+      },
+      {
+        "title": "Direct Scheduling & Support",
+        "description": "Reach out to confirm availability, timing, and answers specific to termite inspections."
+      }
+    ],
+    "overview": [
+      "Tidewater Pest & Wildlife Control delivers specialized termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Every engagement starts with a thorough evaluation so the scope, materials, and timeline match your exact goals.",
+      "Our team focuses on measurable quality, clean preparation, and lasting results tailored to residential pest control — licensed residential pest control: termite inspections, mosquito control, rodent exclusion, bed bug treatment, and wildlife removal for homes across the lowcountry., giving you a straightforward path from initial request to final walkthrough."
+    ],
+    "sections": [
+      {
+        "id": "context",
+        "eyebrow": "Pest or Wildlife Service Context",
+        "heading": "Termite inspections what to expect",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Tidewater Pest & Wildlife Control delivers specialized termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Every engagement starts with a thorough evaluation so the scope, materials, and timeline match your exact goals.",
+          "Our team focuses on measurable quality, clean preparation, and lasting results tailored to residential pest control — licensed residential pest control: termite inspections, mosquito control, rodent exclusion, bed bug treatment, and wildlife removal for homes across the lowcountry., giving you a straightforward path from initial request to final walkthrough."
+        ]
+      },
+      {
+        "id": "key-dimensions",
+        "bullets": [
+          "Termite Inspections Baseline: Structured discovery and verification anchored to Tidewater Pest & Wildlife Control standards.",
+          "Execution Discipline: Clear milestones and transparent review gates from kickoff through handoff.",
+          "Measurable Impact: Concrete metrics and ongoing visibility after launch."
+        ],
+        "eyebrow": "Key Scope",
+        "heading": "Termite Inspections Breakdown & Deliverables",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every termite inspections engagement with Tidewater Pest & Wildlife Control aligns technical execution, measurable controls, and clear documentation around your goals."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Termite Inspections in Charleston",
+        "href": "/local-services/termite-inspections-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Termite Inspections in Mount Pleasant",
+        "href": "/local-services/termite-inspections-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Termite Inspections in Summerville",
+        "href": "/local-services/termite-inspections-summerville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Termite Inspections in James Island",
+        "href": "/local-services/termite-inspections-james-island",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Termite Inspections",
+    "firstH2": "Termite inspections what to expect",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/services/termite-inspections",
+        "name": "Termite Inspections",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Termite inspections: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast sup",
+        "serviceType": "termite inspections"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included in termite inspections from Tidewater Pest & Wildlife Control?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our termite inspections service covers initial inspection, clear scope confirmation, precision execution, and a final walkthrough so you know exactly what to expect before work begins.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I request a quote or schedule termite inspections?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the Request Quote button on this page or reach out via our contact form to share your details and preferred timing.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas does Tidewater Pest & Wildlife Control serve for termite inspections?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Tidewater Pest & Wildlife Control provides termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Contact our team to confirm appointment availability in your area.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Termite inspections: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast sup"
+      }
+    ],
+    "metaTitle": "Termite inspections | Tidewater Pest & Wildlife Control",
+    "keywordDensity": 8.43,
+    "primaryKeyword": "termite inspections",
+    "metaDescription": "Termite inspections: clear specifications, transparent pricing, and verified quality. Review the full details, then order or inquire today. Fast sup",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:16.439Z"
+}

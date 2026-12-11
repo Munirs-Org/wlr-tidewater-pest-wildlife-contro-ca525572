@@ -1,0 +1,324 @@
+{
+  "id": "91b7f6f1-b084-456e-8384-54b8bd6d685b",
+  "title": "Bed Bug Treatment",
+  "slug": "bed-bug-treatment",
+  "primaryKeyword": "bed bug treatment",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book Your Free Bed Bug Inspection",
+      "buttonLink": "/contact?service=Bed%20Bug%20Treatment",
+      "buttonText": "Book a Free Inspection",
+      "description": "Suspect bed bugs in your Charleston, Mount Pleasant, Summerville, or James Island home? Tidewater Pest & Wildlife Control offers free inspections and a written treatment plan, so you know exactly what it takes to get your home back."
+    },
+    "faqs": [
+      {
+        "answer": "Common signs include itchy welts in lines or clusters, small rust-colored fecal spots on sheets and mattresses, shed skins, and live insects in mattress seams or headboard joints. If you notice any of these, a free inspection from Tidewater Pest & Wildlife Control will confirm whether bed bugs are present and how far the infestation has spread.",
+        "question": "How do I know if I need professional bed bug treatment?"
+      },
+      {
+        "answer": "Most homes require a cycle of two to three treatments spaced to target newly hatched bed bugs, since eggs can survive the first application and hatch within one to two weeks. Your technician will outline the exact visit schedule in your written treatment scope after the initial inspection.",
+        "question": "How many treatments does it take to eliminate bed bugs?"
+      },
+      {
+        "answer": "In most cases, no. Professional bed bug treatment is designed to treat mattresses, box springs, and furniture in place using targeted applications. We will tell you honestly during the inspection if any item is beyond treatment, but discarding furniture is rarely necessary when the full harborage area is treated correctly.",
+        "question": "Do I need to throw away my mattress or furniture?"
+      },
+      {
+        "answer": "We provide licensed bed bug treatment for homes throughout Charleston, SC, Mount Pleasant, SC, Summerville, SC, and James Island, SC. Homeowners in any of these communities can request a free inspection and a written treatment plan from our local technicians.",
+        "question": "Which areas do you serve for bed bug treatment?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Bed%20Bug%20Treatment",
+      "ctaText": "Book a Free Inspection",
+      "headline": "Bed Bug Treatment",
+      "subheadline": "Licensed bed bug treatment for homes across the Lowcountry, from Charleston to Summerville. Tidewater Pest & Wildlife Control finds every hiding spot and eliminates the infestation at its source."
+    },
+    "slots": {
+      "link_contact": "/contact",
+      "link_services": "/services",
+      "link_contact_anchor": "Contact our team to schedule your free inspection",
+      "link_services_anchor": "Explore all of our residential pest control services",
+      "link_wildlife_removal": "/services/wildlife-removal",
+      "link_bed_bugs_charleston": "/local-services/bed-bug-treatment-charleston",
+      "link_bed_bugs_summerville": "/local-services/bed-bug-treatment-summerville",
+      "link_bed_bugs_james_island": "/local-services/bed-bug-treatment-james-island",
+      "link_bed_bugs_mount_pleasant": "/local-services/bed-bug-treatment-mount-pleasant",
+      "link_wildlife_removal_anchor": "professional wildlife removal services",
+      "link_bed_bugs_charleston_anchor": "bed bug treatment in Charleston, SC",
+      "link_bed_bugs_summerville_anchor": "bed bug treatment in Summerville, SC",
+      "link_bed_bugs_james_island_anchor": "bed bug treatment in James Island, SC",
+      "link_bed_bugs_mount_pleasant_anchor": "bed bug treatment in Mount Pleasant, SC"
+    },
+    "excerpt": "Licensed bed bug treatment for homes across the Lowcountry, from Charleston to Summerville. Tidewater Pest & Wildlife Control finds every hiding spot and elimin",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Inspection & Scope",
+          "stepNumber": 1,
+          "description": "A licensed technician inspects bedrooms, furniture, and harborages, documents findings, and provides a written treatment plan with clear pricing."
+        },
+        {
+          "title": "Targeted Treatment",
+          "stepNumber": 2,
+          "description": "We treat mattresses, box springs, furniture, baseboards, and wall voids with professional-grade products, guided by a homeowner prep checklist."
+        },
+        {
+          "title": "Follow-Up & Clearance",
+          "stepNumber": 3,
+          "description": "Scheduled follow-up visits eliminate newly hatched bed bugs during the egg hatch window, and we verify your home is fully bed bug free."
+        }
+      ],
+      "headline": "Our Bed Bug Treatment Process"
+    },
+    "features": [
+      {
+        "title": "Free Detailed Inspection",
+        "description": "Our licensed technicians inspect mattresses, furniture, baseboards, and wall voids to map the full extent of the infestation before any treatment begins."
+      },
+      {
+        "title": "Targeted Harborages Treatment",
+        "description": "Professional-grade applications reach the seams, cracks, and crevices where bed bugs live and breed, including areas consumer products cannot penetrate."
+      },
+      {
+        "title": "Follow-Up Verification Visits",
+        "description": "Scheduled follow-up treatments target newly hatched bed bugs within the egg hatch window, confirming the infestation is fully eliminated."
+      }
+    ],
+    "overview": [
+      "Bed bugs are one of the most stubborn pests a Lowcountry homeowner can face. They hide in mattress seams, headboards, baseboards, and electrical outlets, and a single missed female can restart an entire infestation. Tidewater Pest & Wildlife Control provides licensed bed bug treatment built on detailed inspections, targeted applications, and follow-up verification so the problem is resolved, not just suppressed.",
+      "Our technicians serve homeowners in Charleston, Mount Pleasant, Summerville, and James Island with a treatment methodology tailored to each home's construction and infestation severity. We combine thorough visual detection with professional-grade products and precise application techniques that reach the cracks, crevices, and harborages where bed bugs actually live.",
+      "Every bed bug treatment plan includes a documented inspection, a clear scope of work, and scheduled follow-up visits to confirm the infestation is fully eliminated. Homeowners receive practical preparation checklists and prevention guidance, so once the bed bugs are gone, they stay gone."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "How long bed bugs can survive between feedings",
+            "value": "6-12 months"
+          },
+          {
+            "label": "Laying rate of a single adult female bed bug",
+            "value": "1-5 eggs/day"
+          }
+        ],
+        "bullets": [
+          "Bed bugs hide in seams, tufts, and joints, not just on the mattress surface",
+          "Eggs are resistant to many consumer products and require professional formulations",
+          "Improper treatment can spread bed bugs to adjoining rooms and neighboring units",
+          "Licensed application ensures products reach harborages safely and effectively"
+        ],
+        "eyebrow": "The Problem",
+        "heading": "Why Bed Bug Treatment Requires a Licensed Professional",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Bed bugs are exceptional hiders. They flatten to fit into gaps thinner than a credit card, survive months without a blood meal, and scatter when disturbed by over-the-counter sprays. Store-bought foggers often push bed bugs deeper into walls and adjacent rooms, spreading the infestation before it is ever controlled.",
+          "Effective bed bug treatment depends on correctly identifying every harborage area and applying the right products in the right sequence. Our licensed technicians are trained in bed bug biology and behavior, which means we treat the mattress, box spring, furniture, baseboards, wall voids, and transition points in a coordinated way rather than spot-treating visible bugs alone."
+        ]
+      },
+      {
+        "id": "method",
+        "stats": [
+          {
+            "label": "Typical treatment cycle for full elimination",
+            "value": "2-3 visits"
+          },
+          {
+            "label": "Bed bug egg hatch window our follow-ups target",
+            "value": "7-14 days"
+          }
+        ],
+        "bullets": [
+          "Free inspection with documented findings and a written treatment scope",
+          "Targeted applications to mattresses, furniture, baseboards, and wall voids",
+          "Scheduled follow-up visits to eliminate newly hatched bed bugs",
+          "Homeowner preparation checklist provided before every treatment visit"
+        ],
+        "eyebrow": "Our Method",
+        "heading": "How Our Bed Bug Treatment Process Works",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every service begins with a free, detailed inspection of bedrooms, living areas, and furniture. We look for live insects, shed skins, fecal spotting, and eggs in the seams and crevices where bed bugs congregate. This inspection determines the treatment scope, the number of visits required, and the specific products best suited to your home.",
+          "Treatment day involves targeted applications to identified harborages, including mattress and box spring treatment, crack-and-crevice work along baseboards and window frames, and treatment of furniture joints and wall voids. We follow up on a scheduled cycle to catch any newly hatched nymphs, because bed bug eggs can survive the first application and hatch within one to two weeks."
+        ]
+      },
+      {
+        "id": "coverage",
+        "table": {
+          "rows": [
+            [
+              "Charleston, SC",
+              "Full inspection and multi-visit treatment",
+              "Free inspection on request"
+            ],
+            [
+              "Mount Pleasant, SC",
+              "Targeted harborages and follow-up cycle",
+              "Free inspection on request"
+            ],
+            [
+              "Summerville, SC",
+              "Whole-home scope with prep checklist",
+              "Free inspection on request"
+            ],
+            [
+              "James Island, SC",
+              "Discreet treatment and prevention guidance",
+              "Free inspection on request"
+            ]
+          ],
+          "headers": [
+            "Service Area",
+            "What We Deliver",
+            "Scheduling"
+          ]
+        },
+        "bullets": [
+          "Charleston, SC: treatment plans adapted to historic and multi-story homes",
+          "Mount Pleasant, SC: fast scheduling for suburban single-family residences",
+          "Summerville, SC: full-service coverage for growing residential neighborhoods",
+          "James Island, SC: discreet, thorough service for coastal homes"
+        ],
+        "eyebrow": "Service Areas",
+        "heading": "Bed Bug Treatment Across the Lowcountry",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Tidewater Pest & Wildlife Control provides bed bug treatment to homeowners throughout Charleston, Mount Pleasant, Summerville, and James Island. Each of these communities has distinct housing stock, from historic Charleston homes with layered construction to newer Mount Pleasant and Summerville developments, and our technicians adjust inspection and treatment strategy accordingly.",
+          "Because bed bugs travel easily through luggage, secondhand furniture, and shared walls, we also advise on prevention after treatment is complete. Homeowners receive practical guidance on travel precautions, furniture inspections, and early detection habits that make any future introduction easy to catch before it becomes an infestation."
+        ]
+      },
+      {
+        "id": "decision",
+        "stats": [
+          {
+            "label": "Licensed and trained residential applicators",
+            "value": "100%"
+          },
+          {
+            "label": "Initial bed bug inspection for homeowners",
+            "value": "Free"
+          }
+        ],
+        "bullets": [
+          "Insist on a documented inspection before any treatment quote",
+          "Confirm follow-up visits are included in the treatment scope",
+          "Verify the provider holds a current South Carolina pest control license",
+          "Ask about preparation checklists and post-treatment prevention guidance"
+        ],
+        "eyebrow": "Buyer Guide",
+        "heading": "What to Look for in a Bed Bug Treatment Provider",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "When comparing bed bug treatment providers, ask whether the company performs a documented inspection before quoting, whether follow-up visits are included, and what happens if bed bugs reappear after the treatment cycle ends. A reputable provider answers all three clearly and in writing, because bed bug elimination depends on verification, not a single spray.",
+          "Licensing matters as well. South Carolina requires structural pest control applicators to be licensed and trained in product handling and application standards. Tidewater Pest & Wildlife Control is fully licensed for residential pest control, and our technicians treat your home, family, and pets with the same care we would expect in our own."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Bed Bug Treatment in Charleston",
+        "href": "/local-services/bed-bug-treatment-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Bed Bug Treatment in Mount Pleasant",
+        "href": "/local-services/bed-bug-treatment-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Bed Bug Treatment in Summerville",
+        "href": "/local-services/bed-bug-treatment-summerville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Bed Bug Treatment in James Island",
+        "href": "/local-services/bed-bug-treatment-james-island",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Bed Bug Treatment",
+    "firstH2": "Explore Bed Bug Treatment",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/services/bed-bug-treatment",
+        "name": "Bed Bug Treatment",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover bed bug treatment with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now.",
+        "serviceType": "bed bug treatment"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How do I know if I need professional bed bug treatment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Common signs include itchy welts in lines or clusters, small rust-colored fecal spots on sheets and mattresses, shed skins, and live insects in mattress seams or headboard joints. If you notice any of these, a free inspection from Tidewater Pest & Wildlife Control will confirm whether bed bugs are present and how far the infestation has spread.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How many treatments does it take to eliminate bed bugs?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Most homes require a cycle of two to three treatments spaced to target newly hatched bed bugs, since eggs can survive the first application and hatch within one to two weeks. Your technician will outline the exact visit schedule in your written treatment scope after the initial inspection.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to throw away my mattress or furniture?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In most cases, no. Professional bed bug treatment is designed to treat mattresses, box springs, and furniture in place using targeted applications. We will tell you honestly during the inspection if any item is beyond treatment, but discarding furniture is rarely necessary when the full harborage area is treated correctly.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which areas do you serve for bed bug treatment?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We provide licensed bed bug treatment for homes throughout Charleston, SC, Mount Pleasant, SC, Summerville, SC, and James Island, SC. Homeowners in any of these communities can request a free inspection and a written treatment plan from our local technicians.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover bed bug treatment with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now."
+      }
+    ],
+    "metaTitle": "Tidewater Pest | Bed Bug Treatment (Official Site) |...",
+    "keywordDensity": 4.4,
+    "primaryKeyword": "bed bug treatment",
+    "metaDescription": "Discover bed bug treatment with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:15.475Z"
+}

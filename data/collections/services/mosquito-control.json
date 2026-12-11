@@ -1,0 +1,316 @@
+{
+  "id": "db50ee7e-4df0-4d8e-a806-212fc3468670",
+  "title": "Mosquito Control",
+  "slug": "mosquito-control",
+  "primaryKeyword": "mosquito control",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Reclaim Your Backyard This Season",
+      "buttonLink": "/contact?service=Mosquito%20Control",
+      "buttonText": "Book a Free Inspection",
+      "description": "Book a free inspection with Tidewater Pest & Wildlife Control and get a mosquito control plan built for your Lowcountry home. Serving Charleston, Mount Pleasant, Summerville, and James Island."
+    },
+    "faqs": [
+      {
+        "answer": "Barrier treatments typically remain effective for about 21 to 30 days, which is why we recommend recurring applications throughout peak season. Heavy rainfall can shorten residual life, so our technicians adjust the schedule based on weather and observed activity.",
+        "question": "How long does a mosquito control treatment last?"
+      },
+      {
+        "answer": "Yes. We use EPA-registered products applied by licensed professionals according to label directions. We recommend keeping children and pets indoors during application and until surfaces are dry, usually within 30 to 60 minutes.",
+        "question": "Is mosquito treatment safe for children and pets?"
+      },
+      {
+        "answer": "In the Lowcountry, mosquito activity can begin as early as March. Starting treatments in early spring prevents populations from establishing, though we can begin service at any point and still achieve significant reduction within the first one to two visits.",
+        "question": "When should I start mosquito control in the Charleston area?"
+      },
+      {
+        "answer": "Our mosquito control coverage is focused on Charleston, SC, Mount Pleasant, SC, Summerville, SC, and James Island, SC. Contact us to confirm availability for your specific address within these service areas.",
+        "question": "Do you serve areas outside Charleston, Mount Pleasant, Summerville, and James Island?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Mosquito%20Control",
+      "ctaText": "Book a Free Inspection",
+      "headline": "Mosquito Control",
+      "subheadline": "Licensed mosquito control for homes across the Lowcountry, from Charleston and Mount Pleasant to Summerville and James Island. Season-long treatments that reclaim your yard from biting pests."
+    },
+    "slots": {
+      "internal_link_contact": "Contact Tidewater Pest & Wildlife Control to book your free mosquito inspection.",
+      "internal_link_services": "Explore our full range of residential pest services, from termite inspections to wildlife removal.",
+      "internal_link_rodent_exclusion": "Pair mosquito control with professional rodent exclusion for complete home protection.",
+      "internal_link_mosquito_charleston": "See details for mosquito control in Charleston, SC.",
+      "internal_link_mosquito_summerville": "See details for mosquito control in Summerville, SC.",
+      "internal_link_mosquito_james_island": "See details for mosquito control in James Island, SC.",
+      "internal_link_mosquito_mount_pleasant": "See details for mosquito control in Mount Pleasant, SC."
+    },
+    "excerpt": "Licensed mosquito control for homes across the Lowcountry, from Charleston and Mount Pleasant to Summerville and James Island. Season-long treatments that recla",
+    "process": {
+      "steps": [
+        {
+          "title": "Free Property Inspection",
+          "stepNumber": 1,
+          "description": "A licensed technician walks your property to identify breeding sites, drainage issues, and shaded resting zones, then builds a treatment plan tailored to your yard."
+        },
+        {
+          "title": "First Treatment Application",
+          "stepNumber": 2,
+          "description": "We apply larvicide to standing water sources and a residual barrier treatment to vegetation, fence lines, and structural surfaces where adult mosquitoes rest."
+        },
+        {
+          "title": "Season-Long Maintenance",
+          "stepNumber": 3,
+          "description": "Recurring treatments every 21 to 30 days through peak season keep protection continuous, with documented results and free re-treatment if activity persists."
+        }
+      ],
+      "headline": "How Our Mosquito Control Service Works"
+    },
+    "features": [
+      {
+        "title": "Licensed, Local Technicians",
+        "description": "Every treatment is applied by a South Carolina licensed professional who knows Lowcountry mosquito species, breeding patterns, and neighborhood-specific pressure points."
+      },
+      {
+        "title": "Integrated Larvicide and Barrier Program",
+        "description": "We stop mosquitoes at the source with larvicide in standing water, then eliminate adults with residual barrier treatments on vegetation and shaded resting zones."
+      },
+      {
+        "title": "Satisfaction Guarantee",
+        "description": "If mosquito activity persists between scheduled treatments, we return to reassess and re-treat problem areas at no additional charge."
+      }
+    ],
+    "overview": [
+      "Mosquito control in the Lowcountry is a season-long commitment, not a one-time spray. With warm, humid weather stretching from early spring through late fall, Charleston, Mount Pleasant, Summerville, and James Island homeowners face months of pressure from species that breed in standing water as small as a bottle cap. Tidewater Pest & Wildlife Control builds treatment plans around that reality, targeting both adult mosquitoes and the larvae that keep repopulating your yard.",
+      "Our licensed technicians begin every mosquito control service with a full property inspection, mapping breeding sites, drainage issues, and shaded resting zones where mosquitoes congregate during the day. From there, we apply a layered program: larvicide in standing water sources, targeted barrier treatments on vegetation and structural surfaces, and practical habitat recommendations you can act on between visits.",
+      "Homeowners typically see a dramatic drop in mosquito activity within the first one to two treatments, with consistent suppression maintained through scheduled reapplications every 21 to 30 days during peak season. Every visit is documented, every product is applied by a licensed professional, and every plan is backed by our satisfaction guarantee for residential clients across the region."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Active mosquito season in the Lowcountry",
+            "value": "8+ months"
+          },
+          {
+            "label": "Water depth sufficient for mosquito breeding",
+            "value": "1/2 inch"
+          }
+        ],
+        "bullets": [
+          "Peak mosquito season in the Charleston area runs roughly March through October",
+          "Asian tiger mosquitoes are aggressive daytime biters common in residential neighborhoods",
+          "Mosquitoes can breed in standing water as shallow as half an inch",
+          "Marsh-adjacent properties in Mount Pleasant and James Island need layered, recurring treatment"
+        ],
+        "eyebrow": "The Lowcountry Problem",
+        "heading": "Why Mosquito Control Matters in the Lowcountry",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Charleston's marshes, tidal creeks, and subtropical climate make it one of the most mosquito-active regions in the country. Local species like the Asian tiger mosquito and southern house mosquito thrive in the standing water that collects after afternoon storms, and populations can rebound within days of a single rainfall. For homeowners in Mount Pleasant and James Island, backyards bordering wetlands face especially intense pressure from spring through October.",
+          "Beyond the itch, mosquitoes in South Carolina carry real health risks, including West Nile virus and heartworm transmission to family pets. Effective mosquito control is therefore a health and comfort investment, not a luxury. Understanding how local species breed, rest, and travel is the foundation of every treatment plan we design for Lowcountry homes."
+        ]
+      },
+      {
+        "id": "method",
+        "stats": [
+          {
+            "label": "Reapplication interval during peak season",
+            "value": "21-30 days"
+          },
+          {
+            "label": "Typical timeline to see major activity reduction",
+            "value": "2 treatments"
+          }
+        ],
+        "bullets": [
+          "Full property inspection and breeding-site mapping before the first treatment",
+          "Larvicide applications to standing water that cannot be drained",
+          "Residual barrier treatments on vegetation and shaded structural surfaces",
+          "Written habitat-reduction recommendations after every service visit"
+        ],
+        "eyebrow": "How We Treat",
+        "heading": "Our Layered Mosquito Control Treatment System",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Tidewater Pest & Wildlife Control uses an integrated mosquito control approach that attacks the problem at every life stage. During the initial inspection, your technician identifies breeding sites such as clogged gutters, low spots in the yard, plant saucers, and drainage areas, then treats them with larvicides that stop mosquitoes before they ever take flight.",
+          "Next comes the barrier treatment: a carefully applied product on shrubs, hedges, under-deck areas, fence lines, and other shaded resting surfaces where adult mosquitoes spend their days. This residual protection knocks down existing adults and continues working between visits. We pair every application with source-reduction guidance, so simple fixes like gutter cleaning and irrigation adjustments extend the life of each treatment."
+        ]
+      },
+      {
+        "id": "plans",
+        "table": {
+          "rows": [
+            [
+              "Seasonal Plan",
+              "Ongoing backyard comfort",
+              "Every 21-30 days",
+              "March through October"
+            ],
+            [
+              "Event Treatment",
+              "Weddings, parties, cookouts",
+              "One-time, pre-event",
+              "24-48 hour event window"
+            ],
+            [
+              "Bundled Plan",
+              "Full-home pest protection",
+              "Coordinated schedule",
+              "Year-round options"
+            ]
+          ],
+          "headers": [
+            "Plan Type",
+            "Best For",
+            "Treatment Cadence",
+            "Coverage Window"
+          ]
+        },
+        "bullets": [
+          "Seasonal plans: recurring treatments every 21-30 days, March through October",
+          "Event treatments: applied 24-48 hours before outdoor gatherings",
+          "Bundle discounts available when combined with other residential services",
+          "No long-term contracts required for one-time or seasonal service"
+        ],
+        "eyebrow": "Plan Options",
+        "heading": "Seasonal Plans and One-Time Event Treatments",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Most Lowcountry homeowners choose a seasonal mosquito control plan, with scheduled treatments every 21 to 30 days from spring through fall. This cadence keeps barrier protection continuous through the region's long breeding season and adjusts automatically as weather patterns shift. Seasonal plans can be bundled with termite inspections, rodent exclusion, or general pest service for added value.",
+          "For weddings, cookouts, reunions, and other outdoor gatherings, we also offer one-time event treatments applied 24 to 48 hours before your date. These fast-acting applications dramatically reduce biting activity for the event window and can be combined with a seasonal plan afterward if you decide ongoing protection is worth keeping."
+        ]
+      },
+      {
+        "id": "decision",
+        "stats": [
+          {
+            "label": "Licensed and insured applications",
+            "value": "100%"
+          },
+          {
+            "label": "Initial property inspection",
+            "value": "Free"
+          }
+        ],
+        "bullets": [
+          "Verify South Carolina pesticide applicator licensing before hiring",
+          "Insist on a property-specific inspection rather than a phone-quote-only plan",
+          "Ask for written documentation of products, application zones, and schedules",
+          "Confirm a re-treatment guarantee if activity persists between visits"
+        ],
+        "eyebrow": "Choosing a Provider",
+        "heading": "What to Look for in a Mosquito Control Company",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Not all mosquito control programs are equal. A licensed provider should inspect your specific property before quoting, explain which products will be used and where, and commit to a documented treatment schedule rather than a vague one-size-fits-all spray. In South Carolina, pesticide applicators must hold current state licensing, so always verify credentials before booking.",
+          "Tidewater Pest & Wildlife Control is fully licensed for residential pest control across Charleston, Mount Pleasant, Summerville, and James Island. We provide transparent pricing, clear service documentation after every visit, and a satisfaction guarantee. If mosquito activity persists between scheduled treatments, we return at no additional charge to reassess and re-treat problem zones."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Mosquito Control in Charleston",
+        "href": "/local-services/mosquito-control-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Mosquito Control in Mount Pleasant",
+        "href": "/local-services/mosquito-control-mount-pleasant",
+        "kind": "local_service"
+      },
+      {
+        "label": "Mosquito Control in Summerville",
+        "href": "/local-services/mosquito-control-summerville",
+        "kind": "local_service"
+      },
+      {
+        "label": "Mosquito Control in James Island",
+        "href": "/local-services/mosquito-control-james-island",
+        "kind": "local_service"
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Mosquito Control",
+    "firstH2": "Explore Mosquito Control",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/services/mosquito-control",
+        "name": "Mosquito Control",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover mosquito control with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now.",
+        "serviceType": "mosquito control"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How long does a mosquito control treatment last?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Barrier treatments typically remain effective for about 21 to 30 days, which is why we recommend recurring applications throughout peak season. Heavy rainfall can shorten residual life, so our technicians adjust the schedule based on weather and observed activity.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is mosquito treatment safe for children and pets?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We use EPA-registered products applied by licensed professionals according to label directions. We recommend keeping children and pets indoors during application and until surfaces are dry, usually within 30 to 60 minutes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "When should I start mosquito control in the Charleston area?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In the Lowcountry, mosquito activity can begin as early as March. Starting treatments in early spring prevents populations from establishing, though we can begin service at any point and still achieve significant reduction within the first one to two visits.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve areas outside Charleston, Mount Pleasant, Summerville, and James Island?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our mosquito control coverage is focused on Charleston, SC, Mount Pleasant, SC, Summerville, SC, and James Island, SC. Contact us to confirm availability for your specific address within these service areas.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover mosquito control with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now."
+      }
+    ],
+    "metaTitle": "Mosquito Control by Tidewater Pest - Official Site |...",
+    "keywordDensity": 3.06,
+    "primaryKeyword": "mosquito control",
+    "metaDescription": "Discover mosquito control with Tidewater Pest & Wildlife Control. Featuring verified standards and dedicated client care in Charleston. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:15.092Z"
+}

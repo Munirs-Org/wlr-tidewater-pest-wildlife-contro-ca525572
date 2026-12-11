@@ -1,0 +1,308 @@
+{
+  "postTypeSlug": "local-services",
+  "routePrefix": "/local-services",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T04:11:09.475Z",
+  "posts": [
+    {
+      "id": "c77bd27e-0691-4275-acca-30883fff3448",
+      "title": "Termite Inspections in Charleston",
+      "slug": "termite-inspections-charleston",
+      "url": "/local-services/termite-inspections-charleston",
+      "categorySlug": "termite-inspections",
+      "categoryName": "Termite Inspections",
+      "tags": [
+        "charleston",
+        "termite-inspections"
+      ],
+      "excerpt": "Tidewater Pest & Wildlife Control delivers specialized termite inspections in charleston in Charleston.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:41.089Z"
+    },
+    {
+      "id": "3ceea0ae-048d-4137-8266-6ab1da9f557a",
+      "title": "Termite Inspections in Mount Pleasant",
+      "slug": "termite-inspections-mount-pleasant",
+      "url": "/local-services/termite-inspections-mount-pleasant",
+      "categorySlug": "termite-inspections",
+      "categoryName": "Termite Inspections",
+      "tags": [
+        "mount-pleasant",
+        "termite-inspections"
+      ],
+      "excerpt": "Tidewater Pest & Wildlife Control delivers specialized termite inspections in mount pleasant in Mount Pleasant.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:40.377Z"
+    },
+    {
+      "id": "b287b47d-a72c-4283-8d0d-3e8e495a6d43",
+      "title": "Termite Inspections in Summerville",
+      "slug": "termite-inspections-summerville",
+      "url": "/local-services/termite-inspections-summerville",
+      "categorySlug": "termite-inspections",
+      "categoryName": "Termite Inspections",
+      "tags": [
+        "summerville",
+        "termite-inspections"
+      ],
+      "excerpt": "Licensed termite inspections for Summerville homes, backed by Lowcountry expertise. Schedule your free inspection and protect your biggest investment today.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:39.731Z"
+    },
+    {
+      "id": "5908d38f-99c3-4b50-b7a1-15a095493052",
+      "title": "Termite Inspections in James Island",
+      "slug": "termite-inspections-james-island",
+      "url": "/local-services/termite-inspections-james-island",
+      "categorySlug": "termite-inspections",
+      "categoryName": "Termite Inspections",
+      "tags": [
+        "james-island",
+        "termite-inspections"
+      ],
+      "excerpt": "Licensed termite inspections for James Island homes, backed by detailed reporting and Lowcountry expertise.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:48.324Z"
+    },
+    {
+      "id": "32a1fc27-5612-4e1f-afd1-000049858091",
+      "title": "Mosquito Control in Charleston",
+      "slug": "mosquito-control-charleston",
+      "url": "/local-services/mosquito-control-charleston",
+      "categorySlug": "mosquito-control",
+      "categoryName": "Mosquito Control",
+      "tags": [
+        "charleston",
+        "mosquito-control"
+      ],
+      "excerpt": "Charleston's humid Lowcountry climate makes backyards a breeding ground for mosquitoes nearly year-round.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:49.361Z"
+    },
+    {
+      "id": "c345a083-5c04-4a83-98fa-e51c1c55c8df",
+      "title": "Mosquito Control in Mount Pleasant",
+      "slug": "mosquito-control-mount-pleasant",
+      "url": "/local-services/mosquito-control-mount-pleasant",
+      "categorySlug": "mosquito-control",
+      "categoryName": "Mosquito Control",
+      "tags": [
+        "mount-pleasant",
+        "mosquito-control"
+      ],
+      "excerpt": "Reclaim your Lowcountry backyard from mosquitoes with licensed, science-backed treatments.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:47.565Z"
+    },
+    {
+      "id": "0104a439-5ec1-46a0-8c4a-1d5d3e909afa",
+      "title": "Mosquito Control in Summerville",
+      "slug": "mosquito-control-summerville",
+      "url": "/local-services/mosquito-control-summerville",
+      "categorySlug": "mosquito-control",
+      "categoryName": "Mosquito Control",
+      "tags": [
+        "summerville",
+        "mosquito-control"
+      ],
+      "excerpt": "Reclaim your Lowcountry backyard with licensed mosquito control built for Summerville homes.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:56.682Z"
+    },
+    {
+      "id": "820002bb-feb7-4c3e-820d-2ac89bfc2dfb",
+      "title": "Mosquito Control in James Island",
+      "slug": "mosquito-control-james-island",
+      "url": "/local-services/mosquito-control-james-island",
+      "categorySlug": "mosquito-control",
+      "categoryName": "Mosquito Control",
+      "tags": [
+        "james-island",
+        "mosquito-control"
+      ],
+      "excerpt": "Reclaim your Lowcountry backyard from mosquitoes with licensed, family-safe treatments built for James Island's marshy climate.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:57.925Z"
+    },
+    {
+      "id": "062147a1-06a4-4f61-b0f3-44a5888822b7",
+      "title": "Rodent Exclusion in Charleston",
+      "slug": "rodent-exclusion-charleston",
+      "url": "/local-services/rodent-exclusion-charleston",
+      "categorySlug": "rodent-exclusion",
+      "categoryName": "Rodent Exclusion",
+      "tags": [
+        "charleston",
+        "rodent-exclusion"
+      ],
+      "excerpt": "Charleston homes face year-round pressure from roof rats, mice, and squirrels seeking attic shelter.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:09:57.678Z"
+    },
+    {
+      "id": "32068834-f43c-4d1b-9cec-ed91192d2a6f",
+      "title": "Rodent Exclusion in Mount Pleasant",
+      "slug": "rodent-exclusion-mount-pleasant",
+      "url": "/local-services/rodent-exclusion-mount-pleasant",
+      "categorySlug": "rodent-exclusion",
+      "categoryName": "Rodent Exclusion",
+      "tags": [
+        "mount-pleasant",
+        "rodent-exclusion"
+      ],
+      "excerpt": "Licensed rodent exclusion for Mount Pleasant homes, from attic entry points to crawlspace gaps.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:08.886Z"
+    },
+    {
+      "id": "85ec3009-9f2b-4070-8232-2b4daa9a4b7f",
+      "title": "Rodent Exclusion in Summerville",
+      "slug": "rodent-exclusion-summerville",
+      "url": "/local-services/rodent-exclusion-summerville",
+      "categorySlug": "rodent-exclusion",
+      "categoryName": "Rodent Exclusion",
+      "tags": [
+        "summerville",
+        "rodent-exclusion"
+      ],
+      "excerpt": "Licensed rodent exclusion in Summerville that seals rats and mice out of your home for good.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:07.479Z"
+    },
+    {
+      "id": "e8ea752d-7732-4bab-90fd-b29fb89139b2",
+      "title": "Rodent Exclusion in James Island",
+      "slug": "rodent-exclusion-james-island",
+      "url": "/local-services/rodent-exclusion-james-island",
+      "categorySlug": "rodent-exclusion",
+      "categoryName": "Rodent Exclusion",
+      "tags": [
+        "james-island",
+        "rodent-exclusion"
+      ],
+      "excerpt": "Licensed rodent exclusion for James Island homes, built for Lowcountry humidity and marsh-edge pressure.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:06.390Z"
+    },
+    {
+      "id": "adb2d1e5-b059-4332-a84d-058b3a30875a",
+      "title": "Bed Bug Treatment in Charleston",
+      "slug": "bed-bug-treatment-charleston",
+      "url": "/local-services/bed-bug-treatment-charleston",
+      "categorySlug": "bed-bug-treatment",
+      "categoryName": "Bed Bug Treatment",
+      "tags": [
+        "charleston",
+        "bed-bug-treatment"
+      ],
+      "excerpt": "Bed bugs spread fast through Charleston homes, hiding in mattresses, baseboards, and furniture seams.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:15.437Z"
+    },
+    {
+      "id": "e7d0c5d4-d833-4938-80ce-0c41efc7753f",
+      "title": "Bed Bug Treatment in Mount Pleasant",
+      "slug": "bed-bug-treatment-mount-pleasant",
+      "url": "/local-services/bed-bug-treatment-mount-pleasant",
+      "categorySlug": "bed-bug-treatment",
+      "categoryName": "Bed Bug Treatment",
+      "tags": [
+        "mount-pleasant",
+        "bed-bug-treatment"
+      ],
+      "excerpt": "Licensed local exterminators delivering thorough bed bug treatment in Mount Pleasant homes. Book a free inspection and sleep easy again.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:18.257Z"
+    },
+    {
+      "id": "3c8c7926-4abc-44d8-96f9-8a93a249d7af",
+      "title": "Bed Bug Treatment in Summerville",
+      "slug": "bed-bug-treatment-summerville",
+      "url": "/local-services/bed-bug-treatment-summerville",
+      "categorySlug": "bed-bug-treatment",
+      "categoryName": "Bed Bug Treatment",
+      "tags": [
+        "summerville",
+        "bed-bug-treatment"
+      ],
+      "excerpt": "Tidewater Pest & Wildlife Control delivers licensed bed bug treatment in Summerville homes, from mattress-level inspections to full heat and residual.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:18.218Z"
+    },
+    {
+      "id": "32a583a0-d493-4400-a6ac-8ed5b5005ca5",
+      "title": "Bed Bug Treatment in James Island",
+      "slug": "bed-bug-treatment-james-island",
+      "url": "/local-services/bed-bug-treatment-james-island",
+      "categorySlug": "bed-bug-treatment",
+      "categoryName": "Bed Bug Treatment",
+      "tags": [
+        "james-island",
+        "bed-bug-treatment"
+      ],
+      "excerpt": "Tidewater Pest & Wildlife Control delivers specialized bed bug treatment in james island in James Island.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:26.649Z"
+    },
+    {
+      "id": "5fa97ee5-9ac9-496d-aab9-438bb2960a19",
+      "title": "Wildlife Removal in Charleston",
+      "slug": "wildlife-removal-charleston",
+      "url": "/local-services/wildlife-removal-charleston",
+      "categorySlug": "wildlife-removal",
+      "categoryName": "Wildlife Removal",
+      "tags": [
+        "charleston",
+        "wildlife-removal"
+      ],
+      "excerpt": "Raccoons in the attic, squirrels in the walls, or snakes under the porch?",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:28.516Z"
+    },
+    {
+      "id": "b07e0f9e-3051-4946-a8b4-7936aeb21ee6",
+      "title": "Wildlife Removal in Mount Pleasant",
+      "slug": "wildlife-removal-mount-pleasant",
+      "url": "/local-services/wildlife-removal-mount-pleasant",
+      "categorySlug": "wildlife-removal",
+      "categoryName": "Wildlife Removal",
+      "tags": [
+        "mount-pleasant",
+        "wildlife-removal"
+      ],
+      "excerpt": "Licensed wildlife removal for Mount Pleasant homes, from attic invaders to yard burrows.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:28.451Z"
+    },
+    {
+      "id": "fe1687ab-01c3-425f-b735-26c33d22590e",
+      "title": "Wildlife Removal in Summerville",
+      "slug": "wildlife-removal-summerville",
+      "url": "/local-services/wildlife-removal-summerville",
+      "categorySlug": "wildlife-removal",
+      "categoryName": "Wildlife Removal",
+      "tags": [
+        "summerville",
+        "wildlife-removal"
+      ],
+      "excerpt": "Tidewater Pest & Wildlife Control protects Summerville homes from raccoons, squirrels, bats, and more.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:10:35.143Z"
+    },
+    {
+      "id": "3207468f-856b-4237-b3ea-788ee4c1a727",
+      "title": "Wildlife Removal in James Island",
+      "slug": "wildlife-removal-james-island",
+      "url": "/local-services/wildlife-removal-james-island",
+      "categorySlug": "wildlife-removal",
+      "categoryName": "Wildlife Removal",
+      "tags": [
+        "james-island",
+        "wildlife-removal"
+      ],
+      "excerpt": "Raccoons in the attic? Squirrels in the soffit? Tidewater Pest & Wildlife Control delivers licensed wildlife removal in James Island with humane exclusion.",
+      "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+      "updatedAt": "2026-12-11T04:11:05.771Z"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "id": "00fef49e-2030-4799-9d0e-9b37bec0b7fe",
+  "title": "James Island, SC",
+  "slug": "james-island-sc",
+  "primaryKeyword": "residential pest control in james island",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book a Free Inspection for Your James Island Home",
+      "buttonLink": "/contact?service=Residential%20Pest%20Control%20in%20James%20Island",
+      "buttonText": "Book a Free Inspection",
+      "description": "Protect your home from termites, mosquitoes, rodents, bed bugs, and wildlife with licensed residential pest control in James Island from Tidewater Pest & Wildlife Control."
+    },
+    "faqs": [
+      {
+        "answer": "Pricing depends on your home's size, construction, and the level of pest activity we find during the free inspection. Quarterly protection plans are the most common option, while targeted services like bed bug treatment or wildlife removal are quoted individually after the inspection.",
+        "question": "How much does residential pest control in James Island cost?"
+      },
+      {
+        "answer": "We recommend a professional termite inspection at least annually, with more frequent monitoring for marsh-adjacent properties where subterranean termite pressure is high. If activity is found, a treatment program is established with scheduled follow-up verification.",
+        "question": "How often should my James Island home be treated for termites?"
+      },
+      {
+        "answer": "Mosquito control on James Island is typically most valuable from spring through fall when breeding conditions are active. We adjust treatment frequency seasonally based on weather, standing water, and the layout of your yard and outdoor living areas.",
+        "question": "Do you treat for mosquitoes throughout the whole year?"
+      },
+      {
+        "answer": "Yes. Our licensed wildlife removal service humanely removes nuisance animals, seals the entry points they used, and sanitates affected attic or crawl space areas to prevent re-entry and secondary pest issues.",
+        "question": "Can you handle wildlife like squirrels or raccoons in my attic?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20Pest%20Control%20in%20James%20Island",
+      "ctaText": "Book a Free Inspection",
+      "headline": "Residential Pest Control in James Island",
+      "subheadline": "Tidewater Pest & Wildlife Control delivers licensed residential pest control in James Island, SC. From termite inspections to wildlife removal, we protect Lowcountry homes year-round."
+    },
+    "slots": {
+      "cta_strip": "Book a Free Inspection for your James Island home with Tidewater Pest & Wildlife Control.",
+      "page_title": "Residential Pest Control in James Island, SC",
+      "intro_heading": "Explore Residential Pest Control In James Island",
+      "footer_service_note": "Serving James Island and the greater Charleston, SC Lowcountry with licensed residential pest and wildlife control.",
+      "related_links_heading": "More James Island & Charleston Services"
+    },
+    "excerpt": "Tidewater Pest & Wildlife Control delivers licensed residential pest control in James Island, SC. From termite inspections to wildlife removal, we protect Lowco",
+    "process": {
+      "steps": [
+        {
+          "title": "Request a Free Inspection",
+          "stepNumber": 1,
+          "description": "Call or submit our contact form and we'll schedule a free inspection for your James Island home, typically within the same week on our local routes."
+        },
+        {
+          "title": "Review Your Findings & Plan",
+          "stepNumber": 2,
+          "description": "Your technician documents pest activity, moisture conditions, and entry points, then presents a written treatment plan with transparent pricing and recommended frequency."
+        },
+        {
+          "title": "Treatment & Follow-Up",
+          "stepNumber": 3,
+          "description": "We complete the initial treatment and establish your service schedule. Each follow-up visit includes a documented report so you can track activity reduction over time."
+        }
+      ],
+      "headline": "Getting Started With Tidewater On James Island"
+    },
+    "features": [
+      {
+        "title": "Licensed Lowcountry Expertise",
+        "description": "Our technicians are licensed for structural pest control and wildlife removal, with deep familiarity with James Island's marsh-side termite pressure and coastal climate.",
+        "quote_needed": false
+      },
+      {
+        "title": "Free Initial Inspections",
+        "description": "Every new James Island service starts with a free, documented inspection of your crawl space, attic, and exterior so treatment targets real conditions.",
+        "quote_needed": false
+      },
+      {
+        "title": "Exclusion-First Rodent Control",
+        "description": "We seal the gaps, vents, and penetrations rodents use to enter, delivering lasting exclusion instead of repeat trapping cycles.",
+        "quote_needed": false
+      }
+    ],
+    "overview": [
+      "James Island homes face year-round pest pressure from the Lowcountry's humid, coastal climate. Termites thrive in the marsh-adjacent soil, mosquitoes breed in standing water after summer storms, and rodents seek shelter in crawl spaces as seasons shift. Tidewater Pest & Wildlife Control provides licensed residential pest control in James Island built around these exact local conditions, not generic national treatment plans.",
+      "Our service area program covers termite inspections, mosquito control, rodent exclusion, bed bug treatment, and wildlife removal for James Island residences. Every visit starts with a licensed inspection of your home's exterior, crawl space, and attic, so treatments target active pressure points instead of guessing. Homeowners receive a clear written findings report and a treatment schedule matched to the property.",
+      "The result is measurable: fewer recurring infestations, earlier termite detection before structural damage occurs, and reduced mosquito activity in outdoor living spaces. Whether you live near Fort Johnson, the marsh front, or deeper inland on the island, our technicians service your neighborhood on routes designed for fast scheduling and consistent follow-up."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Active pest season in the Lowcountry",
+            "value": "12 months"
+          },
+          {
+            "label": "Residential services covering James Island",
+            "value": "5 core"
+          }
+        ],
+        "bullets": [
+          "Subterranean termite swarms peak in spring across marsh-adjacent lots",
+          "Mosquito breeding continues through fall in standing water and shaded yards",
+          "Rodents and squirrels seek attic and crawl space entry as temperatures shift"
+        ],
+        "eyebrow": "Local Pest Pressure",
+        "heading": "Why James Island Homes Need Year-Round Pest Protection",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "James Island's mix of marshland, mature trees, and dense residential development creates ideal habitat for subterranean termites, fire ants, roaches, rodents, and mosquitoes. Homes near tidal creeks experience heightened termite swarm pressure each spring, while shaded yards hold moisture that sustains mosquito breeding cycles well into fall.",
+          "Because Lowcountry pests rarely go dormant, a one-time spray rarely solves the problem. Effective residential pest control in James Island requires seasonal inspection cycles, moisture-aware treatment zones, and exclusion work that seals the entry points rodents and wildlife use. Our licensed technicians build each plan around your home's construction type, drainage, and surrounding vegetation."
+        ]
+      },
+      {
+        "id": "services",
+        "table": {
+          "rows": [
+            [
+              "Termite Inspections",
+              "Subterranean termites",
+              "Crawl spaces, foundations, moisture zones"
+            ],
+            [
+              "Mosquito Control",
+              "Breeding & resting sites",
+              "Yards, gutters, shaded landscape"
+            ],
+            [
+              "Rodent Exclusion",
+              "Rats & mice",
+              "Vents, gaps, utility penetrations"
+            ],
+            [
+              "Bed Bug Treatment",
+              "Bed bugs",
+              "Bedrooms, furniture, baseboards"
+            ],
+            [
+              "Wildlife Removal",
+              "Squirrels, raccoons",
+              "Attics, rooflines, entry points"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Primary Target",
+            "Typical Focus Areas"
+          ]
+        },
+        "bullets": [
+          "Licensed termite inspections with written findings reports",
+          "Seasonal mosquito reduction treatments for yards and outdoor living areas",
+          "Rodent exclusion with sealing of entry points, not trapping alone",
+          "Bed bug and wildlife programs with follow-up verification visits"
+        ],
+        "eyebrow": "Service Scope",
+        "heading": "Residential Services We Deliver Across James Island",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Our James Island residential program is built from five licensed offerings. Termite inspections document active colonies, mud tubes, and moisture conditions that invite infestation. Mosquito control treats breeding and resting zones in your landscape to reclaim porches and patios. Rodent exclusion seals gaps, vents, and utility penetrations so mice and rats cannot re-enter after trapping.",
+          "Bed bug treatment uses targeted, room-by-room protocols for bedrooms, furniture, and baseboards, with follow-up verification. Wildlife removal handles squirrels, raccoons, and other nuisance animals humanely, including entry-point repair and sanitation of affected attic spaces. Each service is available individually or bundled into a quarterly protection plan."
+        ]
+      },
+      {
+        "id": "process",
+        "stats": [
+          {
+            "label": "Initial inspection for James Island homes",
+            "value": "Free"
+          },
+          {
+            "label": "Most common protection plan cadence",
+            "value": "Quarterly"
+          }
+        ],
+        "bullets": [
+          "Free initial inspection with same-week scheduling on James Island routes",
+          "Written findings and transparent pricing before any treatment begins",
+          "Quarterly plan options with documented follow-up reports"
+        ],
+        "eyebrow": "How We Work",
+        "heading": "What Scheduling Residential Pest Control In James Island Looks Like",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "Getting started is simple. You request a free inspection through our contact page or by phone, and we schedule a visit on routes we run across James Island and greater Charleston. During the initial inspection, your technician documents pest activity, moisture issues, and structural entry points, then walks you through findings on site.",
+          "From there you receive a written treatment plan with transparent pricing and a recommended service frequency. Most homeowners choose quarterly protection, while active termite or bed bug situations call for a targeted treatment series. Every follow-up visit includes a service report so you can track activity reduction visit by visit."
+        ]
+      },
+      {
+        "id": "decision",
+        "bullets": [
+          "Confirm state licensing for pest and wildlife work",
+          "Insist on an on-site inspection before receiving a quote",
+          "Choose a provider with documented Lowcountry experience",
+          "Require written service reports and follow-up verification"
+        ],
+        "eyebrow": "Choosing a Provider",
+        "heading": "How To Compare Pest Control Providers On James Island",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "When evaluating residential pest control in James Island, verify licensing first. South Carolina requires proper licensing for structural pest control, and Tidewater Pest & Wildlife Control is fully licensed for both pest management and wildlife work. Next, ask whether the company inspects before quoting; providers who quote sight-unseen often over-treat or miss the real source of the problem.",
+          "Also weigh local expertise against national franchises. A Lowcountry-based team understands marsh-side termite pressure, island drainage patterns, and the construction styles common to James Island homes, including raised cottages and pier-and-beam foundations. Finally, confirm the provider documents every visit and offers follow-up verification, so you can hold the program accountable for results."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Termite Inspections in James Island",
+        "href": "/local-services/termite-inspections-james-island",
+        "kind": "local_service"
+      },
+      {
+        "label": "Mosquito Control in James Island",
+        "href": "/local-services/mosquito-control-james-island",
+        "kind": "local_service"
+      },
+      {
+        "label": "Rodent Exclusion in James Island",
+        "href": "/local-services/rodent-exclusion-james-island",
+        "kind": "local_service"
+      },
+      {
+        "label": "Bed Bug Treatment in James Island",
+        "href": "/local-services/bed-bug-treatment-james-island",
+        "kind": "local_service"
+      },
+      {
+        "label": "Wildlife Removal in James Island",
+        "href": "/local-services/wildlife-removal-james-island",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Termite Inspections",
+        "slug": "termite-inspections",
+        "href": "/local-services/termite-inspections-james-island",
+        "excerpt": "Tidewater Pest & Wildlife Control delivers specialized termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Every e",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Mosquito Control",
+        "slug": "mosquito-control",
+        "href": "/local-services/mosquito-control-james-island",
+        "excerpt": "Licensed mosquito control for homes across the Lowcountry, from Charleston and Mount Pleasant to Summerville and James Island. Season-long treatments that recla",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Rodent Exclusion",
+        "slug": "rodent-exclusion",
+        "href": "/local-services/rodent-exclusion-james-island",
+        "excerpt": "Seal rats and mice out of your Lowcountry home for good. Licensed exclusion work backed by free inspections across Charleston, Mount Pleasant, Summerville, and ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Bed Bug Treatment",
+        "slug": "bed-bug-treatment",
+        "href": "/local-services/bed-bug-treatment-james-island",
+        "excerpt": "Licensed bed bug treatment for homes across the Lowcountry, from Charleston to Summerville. Tidewater Pest & Wildlife Control finds every hiding spot and elimin",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Wildlife Removal",
+        "slug": "wildlife-removal",
+        "href": "/local-services/wildlife-removal-james-island",
+        "excerpt": "Humane, licensed wildlife removal for Lowcountry homes. We evict raccoons, squirrels, and other nuisance wildlife, then seal every entry point so they stay out ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential Pest Control in James Island",
+    "firstH2": "Explore Residential Pest Control In James Island",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/service-areas/james-island-sc",
+        "name": "Residential Pest Control in James Island",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover residential pest control in james island with Tidewater Pest & Wildlife Control. Providing verified options across Charleston. Call us now.",
+        "serviceType": "residential pest control in james island"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does residential pest control in James Island cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Pricing depends on your home's size, construction, and the level of pest activity we find during the free inspection. Quarterly protection plans are the most common option, while targeted services like bed bug treatment or wildlife removal are quoted individually after the inspection.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How often should my James Island home be treated for termites?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We recommend a professional termite inspection at least annually, with more frequent monitoring for marsh-adjacent properties where subterranean termite pressure is high. If activity is found, a treatment program is established with scheduled follow-up verification.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you treat for mosquitoes throughout the whole year?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Mosquito control on James Island is typically most valuable from spring through fall when breeding conditions are active. We adjust treatment frequency seasonally based on weather, standing water, and the layout of your yard and outdoor living areas.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can you handle wildlife like squirrels or raccoons in my attic?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our licensed wildlife removal service humanely removes nuisance animals, seals the entry points they used, and sanitates affected attic or crawl space areas to prevent re-entry and secondary pest issues.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover residential pest control in james island with Tidewater Pest & Wildlife Control. Providing verified options across Charleston. Call us now."
+      }
+    ],
+    "metaTitle": "Residential Pest Control In James Island: Tidewater...",
+    "keywordDensity": 4.86,
+    "primaryKeyword": "residential pest control in james island",
+    "metaDescription": "Discover residential pest control in james island with Tidewater Pest & Wildlife Control. Providing verified options across Charleston. Call us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:47.657Z"
+}

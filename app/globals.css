@@ -1,0 +1,173 @@
+@import "tailwindcss";
+@import "../styles/wlr-tokens.css";
+
+/* DESIGN-TRANS-1 semantic tokens from DESIGN.md */
+:root {
+  --background: #f7f5ef;
+  --foreground: #1e2a28;
+  --primary: #2a7a72;
+  --primary-foreground: #ffffff;
+  --surface: #f7f5ef;
+  --surface-alt: #fcfbf8;
+  --card: #f7f5ef;
+  --card-foreground: #1e2a28;
+  --muted: #eceae3;
+  --muted-foreground: #5a6b67;
+  --border: #d2d7cf;
+  --accent: #2a7a72;
+  --accent-foreground: #ffffff;
+  --accent-contrast: #ffffff;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --neutral-dark: #1e2a28;
+  --neutral-dark-foreground: #ffffff;
+  --dark: #1e2a28;
+  --ink: #1e2a28;
+  --ground: #f7f5ef;
+  --color-background: #f7f5ef;
+  --color-foreground: #1e2a28;
+  --color-primary: #2a7a72;
+  --color-primary-foreground: #ffffff;
+  --color-surface: #f7f5ef;
+  --color-surface-alt: #fcfbf8;
+  --color-card: #f7f5ef;
+  --color-card-foreground: #1e2a28;
+  --color-muted: #eceae3;
+  --color-muted-foreground: #5a6b67;
+  --color-border: #d2d7cf;
+  --color-accent: #2a7a72;
+  --color-accent-foreground: #ffffff;
+  --color-accent-contrast: #ffffff;
+  --color-neutral-dark: #1e2a28;
+  --color-neutral-dark-foreground: #ffffff;
+  --color-dark: #1e2a28;
+  --color-ink: #1e2a28;
+  --color-ground: #f7f5ef;
+}
+
+@theme inline {
+  --font-display: var(--font-plus_jakarta_sans);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-plus_jakarta_sans), sans-serif;
+}
+
+@keyframes wlr-marquee {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+.animate-wlr-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: wlr-marquee 26s linear infinite;
+}
+.animate-wlr-marquee:hover {
+  animation-play-state: paused;
+}
+
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 5.5rem; }
+
+/* DESIGN-TRANS-1 subtle atmospheric surface textures (token-derived, zero external assets) */
+.wlr-bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.wlr-bg-dots {
+  background-image: radial-gradient(color-mix(in srgb, var(--border) 75%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.wlr-bg-studio-glow {
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 0%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 72%),
+    linear-gradient(to bottom, color-mix(in srgb, var(--foreground) 4%, transparent), transparent 40%);
+}
+.wlr-bg-diagonal {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 22px,
+    color-mix(in srgb, var(--border) 38%, transparent) 22px,
+    color-mix(in srgb, var(--border) 38%, transparent) 23px
+  );
+}
+.wlr-bg-editorial-rules {
+  background-image: linear-gradient(to right, color-mix(in srgb, var(--border) 48%, transparent) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+
+
+/* DESIGN-QUAL-1 (a52a5ea6 orphan card): .wlr-balanced-grid balances desktop rows by item count — 5 → 3 + 2 wider,
+   4 → 2 + 2, 7 → 3 + 2 + 2, 8 → 3 + 3 + 2 wider. Pure CSS (:has + nth-child), so the builder only adds one class. */
+@media (min-width: 1024px) {
+  .wlr-balanced-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .wlr-balanced-grid > * { grid-column: span 2; }
+  .wlr-balanced-grid:has(> :last-child:nth-child(3n + 2)) > :nth-last-child(-n + 2) { grid-column: span 3; }
+  .wlr-balanced-grid:has(> :last-child:nth-child(3n + 4)) > :nth-last-child(-n + 4) { grid-column: span 3; }
+  .wlr-balanced-grid > :only-child { grid-column: 1 / -1; }
+}
+
+/* DESIGN-QUAL-1 deterministic finishers: custom select, scrollbars, focus, selection (token-derived) */
+html {
+  scrollbar-color: color-mix(in srgb, var(--foreground) 28%, transparent) var(--background);
+  scrollbar-width: thin;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--background); }
+::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--foreground) 28%, transparent);
+  border: 2px solid var(--background);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--foreground) 45%, transparent); }
+::-webkit-scrollbar-corner { background: var(--background); }
+select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 1.15rem) 52%, calc(100% - 0.8rem) 52%;
+  background-size: 0.35rem 0.35rem, 0.35rem 0.35rem;
+  background-repeat: no-repeat;
+  padding-inline-end: 2.25rem;
+  cursor: pointer;
+}
+select::-ms-expand { display: none; }
+select option, select optgroup { background-color: var(--background); color: var(--foreground); }
+html, body { overflow-x: clip; }
+/* Footer columns never crush below their content (live de8ca94a: link columns squeezed to 43px, words split
+   mid-word, beside one long unwrapped service-area line). Unlayered so it beats generated min-w-0 utilities. */
+footer :is(div, nav, section, ul, ol, li, h2, h3, h4, h5, h6, p) { min-width: min-content; }
+footer :is(nav, ul, ol) a { white-space: nowrap; }
+@layer base {
+  h1, h2, h3, h4 { text-wrap: balance; overflow-wrap: break-word; }
+  p, li, dd, blockquote, figcaption { text-wrap: pretty; overflow-wrap: break-word; }
+  @media (pointer: coarse) {
+    button, [role="button"], select, input:not([type="checkbox"]):not([type="radio"]):not([type="range"]) { min-height: 44px; }
+  }
+  select {
+    font: inherit;
+    color: var(--foreground);
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md, 0.5rem);
+    min-height: 2.75rem;
+    padding-block: 0.5rem;
+    padding-inline-start: 0.875rem;
+  }
+  select:disabled { opacity: 0.6; cursor: not-allowed; }
+  input[type="checkbox"], input[type="radio"], input[type="range"], progress { accent-color: var(--primary); }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  ::selection { background-color: color-mix(in srgb, var(--primary) 32%, transparent); }
+}

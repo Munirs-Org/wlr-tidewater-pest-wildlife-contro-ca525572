@@ -1,0 +1,352 @@
+{
+  "id": "e3fbedd8-8d52-4711-8e89-d6df07c08085",
+  "title": "Charleston, SC",
+  "slug": "charleston-sc",
+  "primaryKeyword": "residential pest control in charleston",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Book a Free Inspection in Charleston",
+      "buttonLink": "/contact?service=Residential%20Pest%20Control%20in%20Charleston",
+      "buttonText": "Book a Free Inspection",
+      "description": "Protect your home with licensed residential pest control in Charleston. Schedule your free inspection with Tidewater Pest & Wildlife Control today."
+    },
+    "faqs": [
+      {
+        "answer": "Because the Lowcountry climate keeps termites, mosquitoes, and rodents active nearly year-round, most Charleston homes benefit from quarterly service with seasonal add-ons like mosquito reduction in warmer months. Your free inspection determines the right frequency for your property.",
+        "question": "How often should a Charleston home be treated for pests?"
+      },
+      {
+        "answer": "Yes. Charleston sits in one of the most termite-prone regions of the United States, with Formosan subterranean termites active throughout the area. Annual termite inspections are strongly recommended, and Tidewater offers dedicated termite inspection service for Charleston homes.",
+        "question": "Are termites really a problem in Charleston, SC?"
+      },
+      {
+        "answer": "Yes. Tidewater Pest & Wildlife Control provides free initial inspections for Charleston homeowners. Schedule through our /contact page or call us directly to book a visit.",
+        "question": "Do you offer free inspections in Charleston?"
+      },
+      {
+        "answer": "In addition to Charleston, Tidewater serves communities across the Lowcountry, including Mount Pleasant. See the full list of covered locations on our /service-areas page.",
+        "question": "Which nearby areas do you serve besides Charleston?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Residential%20Pest%20Control%20in%20Charleston",
+      "ctaText": "Book a Free Inspection",
+      "headline": "Residential Pest Control in Charleston",
+      "subheadline": "Charleston homes face year-round pressure from termites, mosquitoes, rodents, and wildlife. Tidewater Pest & Wildlife Control delivers licensed residential pest control built for Lowcountry living."
+    },
+    "slots": {
+      "pageTitle": "Charleston, SC",
+      "bedBugLinkText": "Bed Bug Treatment in Charleston",
+      "rodentLinkText": "Rodent Exclusion in Charleston",
+      "relatedAreaLink": "Mount Pleasant, SC",
+      "termiteLinkText": "Termite Inspections in Charleston",
+      "internalLinksCta": "View all service areas at /service-areas or book your free inspection at /contact",
+      "mosquitoLinkText": "Mosquito Control in Charleston",
+      "wildlifeLinkText": "Wildlife Removal in Charleston",
+      "breadcrumbLocation": "Charleston, SC"
+    },
+    "excerpt": "Charleston homes face year-round pressure from termites, mosquitoes, rodents, and wildlife. Tidewater Pest & Wildlife Control delivers licensed residential pest",
+    "process": {
+      "steps": [
+        {
+          "title": "Book a Free Inspection",
+          "stepNumber": 1,
+          "description": "Schedule online or by phone. A licensed technician inspects your home's interior, exterior, crawlspace, and attic for signs of pest and wildlife activity."
+        },
+        {
+          "title": "Review Your Treatment Plan",
+          "stepNumber": 2,
+          "description": "We walk you through documented findings and recommend targeted services, whether termite protection, mosquito reduction, rodent exclusion, or wildlife removal."
+        },
+        {
+          "title": "Treatment and Ongoing Monitoring",
+          "stepNumber": 3,
+          "description": "Licensed technicians complete the agreed treatments and schedule seasonal follow-ups timed to Charleston's year-round pest pressure."
+        }
+      ],
+      "headline": "How Tidewater Protects Your Charleston Home"
+    },
+    "features": [
+      {
+        "title": "Licensed Local Technicians",
+        "description": "Every Charleston service visit is performed by state-licensed technicians who live and work in the Lowcountry and know its pest cycles firsthand."
+      },
+      {
+        "title": "Free Home Inspections",
+        "description": "Your program starts with a no-cost inspection covering termites, rodents, mosquitoes, bed bugs, and wildlife activity around your Charleston home."
+      },
+      {
+        "title": "Exclusion-First Approach",
+        "description": "Beyond treating active infestations, we seal the entry points and breeding conditions that cause repeat problems in Lowcountry homes."
+      }
+    ],
+    "overview": [
+      "Charleston's humid subtropical climate creates one of the most active pest environments in the country. Warm winters, heavy seasonal rainfall, and abundant marshland allow termite colonies, mosquito populations, and rodent activity to persist through every month of the year. Homeowners searching for residential pest control in Charleston need a licensed provider who understands these local pressure points rather than a one-size-fits-all treatment plan.",
+      "Tidewater Pest & Wildlife Control provides licensed residential pest control across Charleston, SC, covering termite inspections, mosquito control, rodent exclusion, bed bug treatment, and wildlife removal. Every service begins with a full property inspection so treatments target the actual source of activity, not just the symptoms you can see.",
+      "Our approach pairs proven treatment methods with exclusion work that keeps pests from returning. Charleston homeowners receive a documented treatment plan, clear scheduling options, and follow-up monitoring designed around the seasonality of Lowcountry pests. The result is a home that stays protected through every season, from spring termite swarms to fall rodent intrusions."
+    ],
+    "sections": [
+      {
+        "id": "challenge",
+        "stats": [
+          {
+            "label": "Termite activity window in the Lowcountry",
+            "value": "Year-round"
+          },
+          {
+            "label": "Typical Charleston mosquito season",
+            "value": "9+ months"
+          },
+          {
+            "label": "State-certified pest control technicians",
+            "value": "Licensed"
+          }
+        ],
+        "bullets": [
+          "Formosan subterranean termites are active across the Charleston peninsula and surrounding neighborhoods",
+          "Mosquito season in the Lowcountry can extend from early spring through late fall",
+          "Rodents seek indoor shelter during cooler months and storm events",
+          "Coastal humidity accelerates moisture conditions that attract wood-destroying organisms"
+        ],
+        "eyebrow": "Local Pest Pressure",
+        "heading": "Why Residential Pest Control in Charleston Requires a Local Approach",
+        "layoutHint": "split-prose",
+        "paragraphs": [
+          "Charleston's coastal geography makes residential pest control fundamentally different here than in inland markets. High humidity, standing water after summer storms, and proximity to marsh and tidal creeks sustain termite colonies, mosquito breeding grounds, and rodent populations at levels few other regions experience. Formosan subterranean termites in particular are a serious structural threat to historic and newer Charleston homes alike.",
+          "Generic national treatment programs often miss these regional patterns. Effective residential pest control in Charleston requires knowledge of local swarming seasons, breeding cycles, and the entry points common to Lowcountry construction styles, from raised cottages to slab-on-grade homes. Tidewater's licensed technicians build every plan around those local realities."
+        ]
+      },
+      {
+        "id": "services",
+        "table": {
+          "rows": [
+            [
+              "Termite Inspections",
+              "All Charleston homes",
+              "Wood-destroying organism detection"
+            ],
+            [
+              "Mosquito Control",
+              "Yards near marsh or standing water",
+              "Breeding site reduction and barrier treatments"
+            ],
+            [
+              "Rodent Exclusion",
+              "Homes with entry point gaps",
+              "Sealing and population removal"
+            ],
+            [
+              "Bed Bug Treatment",
+              "Suspected or confirmed infestations",
+              "Targeted elimination program"
+            ],
+            [
+              "Wildlife Removal",
+              "Attic and crawlspace intrusions",
+              "Humane removal and exclusion"
+            ]
+          ],
+          "headers": [
+            "Service",
+            "Best For",
+            "Typical Focus"
+          ]
+        },
+        "eyebrow": "Scope of Services",
+        "heading": "Residential Pest Control Services Available in Charleston",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Tidewater offers a complete residential service lineup for Charleston homeowners, each beginning with a free inspection to identify current activity and structural risk factors. Termite inspections document any wood-destroying organism presence and are available as a dedicated service at /local-services/termite-inspections-charleston.",
+          "Mosquito reduction programs target breeding sites and resting areas around your yard through /local-services/mosquito-control-charleston. Rodent exclusion seals entry points rather than relying on baiting alone, detailed at /local-services/rodent-exclusion-charleston. Bed bug treatment and wildlife removal round out the offering for homes dealing with infestations or nuisance animals in attics and crawl spaces."
+        ]
+      },
+      {
+        "id": "process",
+        "bullets": [
+          "Free inspection scheduled at your convenience",
+          "Written findings and treatment recommendations",
+          "Licensed, state-certified technicians on every visit",
+          "Seasonal follow-up calibrated to Lowcountry pest cycles"
+        ],
+        "eyebrow": "How It Works",
+        "heading": "From Free Inspection to Ongoing Protection",
+        "layoutHint": "checklist-grid",
+        "paragraphs": [
+          "Every Charleston engagement starts with a scheduled free inspection of your home's interior, exterior, crawlspace, and attic where applicable. The technician documents signs of termite activity, rodent entry points, mosquito breeding conditions, or wildlife intrusion and reviews findings with you on site.",
+          "From there, you receive a written treatment plan with recommended services, timing, and frequency. Treatments are performed by licensed technicians, and follow-up visits are scheduled based on the pest pressure identified. Homeowners who want continuous coverage can move to a recurring residential plan timed to Charleston's pest seasons."
+        ]
+      },
+      {
+        "id": "outcomes",
+        "stats": [
+          {
+            "label": "Initial Charleston home inspection",
+            "value": "Free"
+          },
+          {
+            "label": "Residential service lines covered",
+            "value": "5 core"
+          },
+          {
+            "label": "Lowcountry-based licensed team",
+            "value": "Local"
+          }
+        ],
+        "eyebrow": "What to Expect",
+        "heading": "Results Charleston Homeowners Can Measure",
+        "layoutHint": "metrics-band",
+        "paragraphs": [
+          "The outcome of a well-built residential pest control program shows up in specific, observable ways: reduced mosquito activity during outdoor evenings, no new rodent droppings or gnaw marks after exclusion work, documented termite-free inspections, and quiet attics free of wildlife. Tidewater tracks these indicators across follow-up visits so progress is visible rather than assumed.",
+          "Charleston homeowners also gain documentation that matters at resale time, including termite inspection records. Neighboring service areas like Mount Pleasant are covered by the same licensed team, and homeowners comparing providers across the region can review all coverage areas on our /service-areas page."
+        ]
+      }
+    ],
+    "serviceAreas": [
+      "Charleston, SC",
+      "Mount Pleasant, SC",
+      "Summerville, SC",
+      "James Island, SC"
+    ],
+    "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 2,
+    "relatedLinks": [
+      {
+        "label": "Termite Inspections in Charleston",
+        "href": "/local-services/termite-inspections-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Mosquito Control in Charleston",
+        "href": "/local-services/mosquito-control-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Rodent Exclusion in Charleston",
+        "href": "/local-services/rodent-exclusion-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Bed Bug Treatment in Charleston",
+        "href": "/local-services/bed-bug-treatment-charleston",
+        "kind": "local_service"
+      },
+      {
+        "label": "Wildlife Removal in Charleston",
+        "href": "/local-services/wildlife-removal-charleston",
+        "kind": "local_service"
+      }
+    ],
+    "availableServices": [
+      {
+        "title": "Termite Inspections",
+        "slug": "termite-inspections",
+        "href": "/local-services/termite-inspections-charleston",
+        "excerpt": "Tidewater Pest & Wildlife Control delivers specialized termite inspections across Charleston, SC, Mount Pleasant, SC, Summerville, SC, James Island, SC. Every e",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Mosquito Control",
+        "slug": "mosquito-control",
+        "href": "/local-services/mosquito-control-charleston",
+        "excerpt": "Licensed mosquito control for homes across the Lowcountry, from Charleston and Mount Pleasant to Summerville and James Island. Season-long treatments that recla",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Rodent Exclusion",
+        "slug": "rodent-exclusion",
+        "href": "/local-services/rodent-exclusion-charleston",
+        "excerpt": "Seal rats and mice out of your Lowcountry home for good. Licensed exclusion work backed by free inspections across Charleston, Mount Pleasant, Summerville, and ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Bed Bug Treatment",
+        "slug": "bed-bug-treatment",
+        "href": "/local-services/bed-bug-treatment-charleston",
+        "excerpt": "Licensed bed bug treatment for homes across the Lowcountry, from Charleston to Summerville. Tidewater Pest & Wildlife Control finds every hiding spot and elimin",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      },
+      {
+        "title": "Wildlife Removal",
+        "slug": "wildlife-removal",
+        "href": "/local-services/wildlife-removal-charleston",
+        "excerpt": "Humane, licensed wildlife removal for Lowcountry homes. We evict raccoons, squirrels, and other nuisance wildlife, then seal every entry point so they stay out ",
+        "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4="
+      }
+    ]
+  },
+  "featuredImageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgODAwIDYwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNlOGU5ZWIiLz48cmVjdCB4PSIyNTAiIHk9IjE5MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjAiIHJ4PSIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGE5MDk5IiBzdHJva2Utd2lkdGg9IjE2Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iMjUwIiByPSIyNiIgZmlsbD0iIzhhOTA5OSIvPjxwYXRoIGQ9Ik0yNjYgMzk2IEwzNTUgMjkwIEw0MTUgMzYwIEw0NDggMzI2IEw1MzQgMzk2IFoiIGZpbGw9IiM4YTkwOTkiLz48L3N2Zz4=",
+  "seoMetadata": {
+    "h1": "Residential Pest Control in Charleston",
+    "firstH2": "Explore Residential Pest Control In Charleston",
+    "schemas": [
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app/service-areas/charleston-sc",
+        "name": "Residential Pest Control in Charleston",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "Tidewater Pest & Wildlife Control",
+          "@type": "LocalBusiness"
+        },
+        "description": "Residential pest control in charleston: clear specifications, transparent pricing, and verified quality. Review the full details, then order or...",
+        "serviceType": "residential pest control in charleston"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often should a Charleston home be treated for pests?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Because the Lowcountry climate keeps termites, mosquitoes, and rodents active nearly year-round, most Charleston homes benefit from quarterly service with seasonal add-ons like mosquito reduction in warmer months. Your free inspection determines the right frequency for your property.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are termites really a problem in Charleston, SC?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Charleston sits in one of the most termite-prone regions of the United States, with Formosan subterranean termites active throughout the area. Annual termite inspections are strongly recommended, and Tidewater offers dedicated termite inspection service for Charleston homes.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer free inspections in Charleston?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Tidewater Pest & Wildlife Control provides free initial inspections for Charleston homeowners. Schedule through our /contact page or call us directly to book a visit.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Which nearby areas do you serve besides Charleston?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "In addition to Charleston, Tidewater serves communities across the Lowcountry, including Mount Pleasant. See the full list of covered locations on our /service-areas page.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-tidewater-pest-wildlife-control-ca525572.vercel.app",
+        "name": "Tidewater Pest & Wildlife Control",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Residential pest control in charleston: clear specifications, transparent pricing, and verified quality. Review the full details, then order or..."
+      }
+    ],
+    "metaTitle": "Residential Pest Control In Charleston | Tidewater |...",
+    "keywordDensity": 2.08,
+    "primaryKeyword": "residential pest control in charleston",
+    "metaDescription": "Residential pest control in charleston: clear specifications, transparent pricing, and verified quality. Review the full details, then order or...",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T04:09:38.559Z"
+}
