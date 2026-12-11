@@ -26,15 +26,15 @@ export default function AboutRuledTrustBand() {
   return (
     <section
       data-analytics-section="about-ruled-trust-band"
-      className="wlr-bg-editorial-rules w-full bg-[var(--accent)] text-[var(--accent-foreground)]"
+      className="wlr-bg-editorial-rules w-full bg-[var(--accent)] text-white"
     >
       <div className="mx-auto max-w-7xl px-6 py-[clamp(40px,3.75vw,72px)] md:px-12">
         <div className="max-w-2xl">
-          <p className="text-sm font-semibold text-white/80">Local coverage</p>
+          <p className="text-sm font-semibold" style={{ color: "#ffffff" }}>Local coverage</p>
           <h2 className="mt-2 text-2xl font-bold tracking-tight text-white md:text-3xl">
             Serving Lowcountry Homes
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-white/85">
+          <p className="mt-3 text-base leading-relaxed" style={{ color: "#ffffff" }}>
             Charleston, SC · Mount Pleasant, SC · Summerville, SC · James Island, SC
           </p>
         </div>
@@ -52,7 +52,7 @@ export default function AboutRuledTrustBand() {
                 />
                 <h3 className="text-base font-semibold text-white">{point.title}</h3>
               </div>
-              <p className="mt-2 text-sm leading-relaxed text-white/80">{point.body}</p>
+              <p className="mt-2 text-sm leading-relaxed" style={{ color: "#ffffff" }}>{point.body}</p>
             </li>
           ))}
         </ul>
